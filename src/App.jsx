@@ -1,0 +1,74 @@
+import { useEffect, useState } from "react";
+import { Route, Routes, useNavigate } from "react-router-dom";
+import Sidebar from "./components/layout/Sidebar";
+import Topbar from "./components/layout/Topbar";
+import { useToast } from "./hooks/useToast";
+import { api } from "./lib/api";
+import { getUser, setUser } from "./lib/session";
+import meta from "./mock/data/meta.json";
+import Admin from "./pages/Admin";
+import Approvals from "./pages/Approvals";
+import Dashboard from "./pages/Dashboard";
+import Emails from "./pages/Emails";
+import Exceptions from "./pages/Exceptions";
+import { Audit, Outbox } from "./pages/Logs";
+import Queue from "./pages/Queue";
+import Simulator from "./pages/Simulator";
+import TicketPage from "./pages/Ticket";
+
+export default function App() {
+  const [users, setUsers] = useState([]);
+  const [me, setMe] = useState(getUser());
+  const [counts, setCounts] = useState({});
+  const [clock, setClock] = useState(null);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const { tick } = useToast();
+  const nav = useNavigate();
+
+  useEffect(() => { api.get("/users").then(setUsers); }, [tick]);
+  useEffect(() => {
+    Promise.all([
+      api.get("/tickets?open_only=true&kind=INVOICE"),
+      api.get("/approvals/mine"),
+      api.get("/tickets?kind=EMAIL&status=TRACKED"),
+      api.get("/clock"),
+    ]).then(([open, appr, em, clk]) => {
+      setCounts({
+        mine: open.filter((t) => t.assigned_to === me && !["APPROVAL_PENDING", "RECEIPT_WAIT"].includes(t.status)).length,
+        exceptions: open.filter((t) => ["EXCEPTION", "VENDOR_HOLD", "POSTED_ON_HOLD"].includes(t.status)).length,
+        approvals: appr.filter((a) => a.approval.status === "PENDING").length,
+        emails: em.length,
+      });
+      setClock(clk);
+    }).catch(() => {});
+  }, [me, tick]);
+
+  const user = users.find((u) => u.username === me);
+  const roles = user?.roles ?? [];
+  const change = (u) => { setUser(u); setMe(u); nav("/"); };
+
+  return (
+    <div className={`app${menuOpen ? " nav-open" : ""}`}>
+      <Sidebar counts={counts} roles={roles} onNavigate={() => setMenuOpen(false)} />
+      <div className="nav-scrim" onClick={() => setMenuOpen(false)} aria-hidden="true" />
+      <div className="main">
+        <Topbar users={users} me={me} clock={clock} mailbox={meta.mailbox} onChangeUser={change} onToggleMenu={() => setMenuOpen((o) => !o)} />
+        <div className="content" key={me}>
+          <Routes>
+            <Route path="/" element={<Dashboard />} />
+            <Route path="/queue" element={<Queue />} />
+            <Route path="/mywork" element={<Queue mine />} />
+            <Route path="/tickets/:id" element={<TicketPage user={user} />} />
+            <Route path="/exceptions" element={<Exceptions />} />
+            <Route path="/approvals" element={<Approvals user={user} />} />
+            <Route path="/emails" element={<Emails />} />
+            <Route path="/admin" element={<Admin user={user} />} />
+            <Route path="/simulator" element={<Simulator />} />
+            <Route path="/outbox" element={<Outbox />} />
+            <Route path="/audit" element={<Audit />} />
+          </Routes>
+        </div>
+      </div>
+    </div>
+  );
+}

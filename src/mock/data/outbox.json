@@ -1,0 +1,191 @@
+[
+ {
+  "id": 1,
+  "to": "tnguyen@zeusinc.com",
+  "subject": "PO match exception AP-000002 - PO 196582",
+  "body": "Line 3: invoiced 197419 but only 100 of 100 left to bill on PO line 1\nLine 6: invoiced 3275 but only 100 of 100 left to bill on PO line 1\nLine 8: invoiced 37941 but only 100 of 100 left to bill on PO line 1\nLine 10: invoiced 387516 but only 100 of 100 left to bill on PO line 1\nPlease respond in DLPM ticket AP-000002.",
+  "kind": "BUYER_NOTIFICATION",
+  "ticket_id": 2,
+  "created_at": "2026-11-16T07:22:51"
+ },
+ {
+  "id": 2,
+  "to": "tnguyen@zeusinc.com",
+  "subject": "PO match exception AP-000007 - PO 210046",
+  "body": "Line 1: price 3.60 vs PO 3.20 (12.5%, 200.00) exceeds tolerance\nPlease respond in DLPM ticket AP-000007.",
+  "kind": "BUYER_NOTIFICATION",
+  "ticket_id": 7,
+  "created_at": "2026-11-16T07:23:36"
+ },
+ {
+  "id": 3,
+  "to": "kbrown@zeusinc.com, tnguyen@zeusinc.com",
+  "subject": "Goods receipt missing: PO 210047 (AP-000008)",
+  "body": "Invoice PTC-55012 from Precision Tubing Components LLC is waiting for a goods receipt on PO 210047. Please post the receipt in EBS by 21-Nov-2026; after that the invoice moves to the 'receipt missing' exception queue.",
+  "kind": "RECEIPT_REQUEST",
+  "ticket_id": 8,
+  "created_at": "2026-11-16T07:23:36"
+ },
+ {
+  "id": 4,
+  "to": "kbrown@zeusinc.com, tnguyen@zeusinc.com",
+  "subject": "Goods receipt missing: PO 210048 (AP-000009)",
+  "body": "Invoice PTC-55019 from Precision Tubing Components LLC is waiting for a goods receipt on PO 210048. Please post the receipt in EBS by 21-Nov-2026; after that the invoice moves to the 'receipt missing' exception queue.",
+  "kind": "RECEIPT_REQUEST",
+  "ticket_id": 9,
+  "created_at": "2026-11-16T07:23:36"
+ },
+ {
+  "id": 5,
+  "to": "tnguyen@zeusinc.com",
+  "subject": "PO match exception AP-000010 - PO 210049",
+  "body": "Line 1: invoiced 40 but only 20 of 50 left to bill on PO line 1\nPlease respond in DLPM ticket AP-000010.",
+  "kind": "BUYER_NOTIFICATION",
+  "ticket_id": 10,
+  "created_at": "2026-11-16T07:23:36"
+ },
+ {
+  "id": 6,
+  "to": "tnguyen@zeusinc.com",
+  "subject": "PO match exception AP-000011 - PO 210050",
+  "body": "PO 210050 is CLOSED - invoice after PO closure\nPlease respond in DLPM ticket AP-000011.",
+  "kind": "BUYER_NOTIFICATION",
+  "ticket_id": 11,
+  "created_at": "2026-11-16T07:23:36"
+ },
+ {
+  "id": 7,
+  "to": "tnguyen@zeusinc.com",
+  "subject": "PO match exception AP-000024 - PO 210058",
+  "body": "Line 2 'Forklift battery 48V' not found on PO 210058 open lines\nPlease respond in DLPM ticket AP-000024.",
+  "kind": "BUYER_NOTIFICATION",
+  "ticket_id": 24,
+  "created_at": "2026-11-16T07:23:37"
+ },
+ {
+  "id": 8,
+  "to": "mreyes@zeusinc.com",
+  "subject": "Approval required: AP-000033 Hartwell & Pierce LLP USD 14,800.00",
+  "body": "Invoice HP-2026-1104 from Hartwell & Pierce LLP for USD 14,800.00 (LEGAL, ZIP) needs your approval (level 1). Open DLPM ticket AP-000033 to approve or reject.",
+  "kind": "APPROVAL_REQUEST",
+  "ticket_id": 33,
+  "created_at": "2026-11-16T07:23:38"
+ },
+ {
+  "id": 9,
+  "to": "mreyes@zeusinc.com",
+  "subject": "Approval required: AP-000034 Hartwell & Pierce LLP USD 6,200.00",
+  "body": "Invoice HP-2026-1105 from Hartwell & Pierce LLP for USD 6,200.00 (LEGAL, ZIP) needs your approval (level 1). Open DLPM ticket AP-000034 to approve or reject.",
+  "kind": "APPROVAL_REQUEST",
+  "ticket_id": 34,
+  "created_at": "2026-11-16T07:23:38"
+ },
+ {
+  "id": 10,
+  "to": "mreyes@zeusinc.com",
+  "subject": "Approval required: AP-000036 Summit Audit Partners LLP USD 12,000.00",
+  "body": "Invoice SAP-1206 from Summit Audit Partners LLP for USD 12,000.00 (AUDIT_CONSULTING, ZIP) needs your approval (level 1). Open DLPM ticket AP-000036 to approve or reject.",
+  "kind": "APPROVAL_REQUEST",
+  "ticket_id": 36,
+  "created_at": "2026-11-16T07:23:38"
+ },
+ {
+  "id": 11,
+  "to": "mreyes@zeusinc.com",
+  "subject": "Approval required: AP-000039 BrightPath Marketing Agency USD 32,000.00",
+  "body": "Invoice BPM-5522 from BrightPath Marketing Agency for USD 32,000.00 (MARKETING, ZIP) needs your approval (level 1). Open DLPM ticket AP-000039 to approve or reject.",
+  "kind": "APPROVAL_REQUEST",
+  "ticket_id": 39,
+  "created_at": "2026-11-16T07:23:39"
+ },
+ {
+  "id": 12,
+  "to": "mreyes@zeusinc.com",
+  "subject": "Approval required: AP-000040 Orangeburg Industrial Properties LLC USD 18,500.00",
+  "body": "Invoice OIP-2026-12 from Orangeburg Industrial Properties LLC for USD 18,500.00 (RENT, ZIP) needs your approval (level 1). Open DLPM ticket AP-000040 to approve or reject.",
+  "kind": "APPROVAL_REQUEST",
+  "ticket_id": 40,
+  "created_at": "2026-11-16T07:23:39"
+ },
+ {
+  "id": 13,
+  "to": "mreyes@zeusinc.com",
+  "subject": "Approval required: AP-000041 Orangeburg Industrial Properties LLC USD 10,000.00",
+  "body": "Invoice OIP-DEP-0042 from Orangeburg Industrial Properties LLC for USD 10,000.00 (PREPAYMENT, ZIP) needs your approval (level 1). Open DLPM ticket AP-000041 to approve or reject.",
+  "kind": "APPROVAL_REQUEST",
+  "ticket_id": 41,
+  "created_at": "2026-11-16T07:23:39"
+ },
+ {
+  "id": 14,
+  "to": "mreyes@zeusinc.com",
+  "subject": "Approval required: AP-000042 Keystone Insurance Group USD 27,450.00",
+  "body": "Invoice KIG-P-77310 from Keystone Insurance Group for USD 27,450.00 (INSURANCE, ZIP) needs your approval (level 1). Open DLPM ticket AP-000042 to approve or reject.",
+  "kind": "APPROVAL_REQUEST",
+  "ticket_id": 42,
+  "created_at": "2026-11-16T07:23:39"
+ },
+ {
+  "id": 15,
+  "to": "mreyes@zeusinc.com",
+  "subject": "Approval required: AP-000044 SC Department of Health and Environmental Control USD 750.00",
+  "body": "Invoice DHEC-AQ-26-3301 from SC Department of Health and Environmental Control for USD 750.00 (GOVERNMENT_FEE, ZIP) needs your approval (level 1). Open DLPM ticket AP-000044 to approve or reject.",
+  "kind": "APPROVAL_REQUEST",
+  "ticket_id": 44,
+  "created_at": "2026-11-16T07:23:41"
+ },
+ {
+  "id": 16,
+  "to": "mreyes@zeusinc.com",
+  "subject": "Approval required: AP-000045 Zeus Industrial Products Ireland Limited USD 24,000.00",
+  "body": "Invoice ZIPIL-IC-2026-031 from Zeus Industrial Products Ireland Limited for USD 24,000.00 (INTERCOMPANY, ZIP) needs your approval (level 1). Open DLPM ticket AP-000045 to approve or reject.",
+  "kind": "APPROVAL_REQUEST",
+  "ticket_id": 45,
+  "created_at": "2026-11-16T07:23:41"
+ },
+ {
+  "id": 17,
+  "to": "mreyes@zeusinc.com",
+  "subject": "Approval required: AP-000046 NovaTech Instruments GmbH EUR 3,200.00",
+  "body": "Invoice NT-2026-04471 from NovaTech Instruments GmbH for EUR 3,200.00 (WIRE, IRL) needs your approval (level 1). Open DLPM ticket AP-000046 to approve or reject.",
+  "kind": "APPROVAL_REQUEST",
+  "ticket_id": 46,
+  "created_at": "2026-11-16T07:23:41"
+ },
+ {
+  "id": 18,
+  "to": "mreyes@zeusinc.com",
+  "subject": "Approval required: AP-000053 Industrial Express Supply Co USD 6,800.00",
+  "body": "Invoice IES-664188 from Industrial Express Supply Co for USD 6,800.00 (STANDARD, ZIP) needs your approval (level 1). Open DLPM ticket AP-000053 to approve or reject.",
+  "kind": "APPROVAL_REQUEST",
+  "ticket_id": 53,
+  "created_at": "2026-11-16T07:23:42"
+ },
+ {
+  "id": 20,
+  "to": "ap-team@zeusinc.com",
+  "subject": "AP daily reconciliation 2026-11-23",
+  "body": "AP daily reconciliation - 2026-11-23\n\nInvoices received: 0\nInvoices posted to EBS: 0 (touchless 0)\n\nOpen work by status:\n  APPROVAL_PENDING: 11\n  CODING_REVIEW: 1\n  EXCEPTION: 23\n  RECEIPT_WAIT: 2\n  SPLIT_REVIEW: 1\n  VALIDATION_PENDING: 9\n\nOpen exceptions:\n  DUPLICATE: 3\n  GL_MAPPING: 1\n  INTAKE: 2\n  MATCHING: 11\n  MISSING_DATA: 6\n  VENDOR: 3\n  VENDOR_RULE: 2\n\nReconciliation with EBS: BALANCED",
+  "kind": "DAILY_RECONCILIATION",
+  "ticket_id": null,
+  "created_at": "2026-11-23T03:28:40"
+ },
+ {
+  "id": 21,
+  "to": "tnguyen@zeusinc.com",
+  "subject": "PO match exception AP-000068 - PO 210081",
+  "body": "Line 1: price 4.98 vs PO 4.60 (8.3%, 380.00) exceeds tolerance\nPlease respond on AP ticket AP-000068.",
+  "kind": "BUYER_NOTIFICATION",
+  "ticket_id": 68,
+  "created_at": "2026-12-04T12:14:56"
+ },
+ {
+  "id": 22,
+  "to": "kbrown@zeusinc.com, tnguyen@zeusinc.com",
+  "subject": "Goods receipt missing: PO 210083 (AP-000070)",
+  "body": "Invoice PTC-55210 from Precision Tubing Components LLC is waiting for a goods receipt on PO 210083. Please post the receipt in EBS by 09-Dec-2026; after that the invoice moves to the 'receipt missing' exception queue.",
+  "kind": "RECEIPT_REQUEST",
+  "ticket_id": 70,
+  "created_at": "2026-12-04T12:14:57"
+ }
+]

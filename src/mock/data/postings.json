@@ -1,0 +1,308 @@
+[
+ {
+  "id": 1,
+  "ticket_id": 6,
+  "attempt": 1,
+  "at": "2026-11-16T07:23:36",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500001",
+   "invoice_num": "AIS-88410",
+   "batch_name": "DLPM-US-ZIP-ZCL-20261116",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ },
+ {
+  "id": 2,
+  "ticket_id": 12,
+  "attempt": 1,
+  "at": "2026-11-16T07:23:36",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500002",
+   "invoice_num": "MLS-2026-1107",
+   "batch_name": "DLPM-US-ZIP-ZCL-20261116",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ },
+ {
+  "id": 3,
+  "ticket_id": 13,
+  "attempt": 1,
+  "at": "2026-11-16T07:23:36",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500003",
+   "invoice_num": "PRP-30988",
+   "batch_name": "DLPM-US-ZIP-ZCL-20261116",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ },
+ {
+  "id": 4,
+  "ticket_id": 15,
+  "attempt": 1,
+  "at": "2026-11-16T07:23:36",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500004",
+   "invoice_num": "BMS-20419",
+   "batch_name": "DLPM-CATHX-20261116",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ },
+ {
+  "id": 5,
+  "ticket_id": 17,
+  "attempt": 1,
+  "at": "2026-11-16T07:23:36",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500005",
+   "invoice_num": "IES-664120",
+   "batch_name": "DLPM-US-ZIP-ZCL-20261116",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ },
+ {
+  "id": 6,
+  "ticket_id": 19,
+  "attempt": 1,
+  "at": "2026-11-16T07:23:37",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500006",
+   "invoice_num": "AIS-88440",
+   "batch_name": "DLPM-US-ZIP-ZCL-20261116",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ },
+ {
+  "id": 7,
+  "ticket_id": 20,
+  "attempt": 1,
+  "at": "2026-11-16T07:23:37",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500007",
+   "invoice_num": "AIS-88441",
+   "batch_name": "DLPM-US-ZIP-ZCL-20261116",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ },
+ {
+  "id": 8,
+  "ticket_id": 21,
+  "attempt": 1,
+  "at": "2026-11-16T07:23:37",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500008",
+   "invoice_num": "AIS-88450",
+   "batch_name": "DLPM-US-ZIP-ZCL-20261116",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ },
+ {
+  "id": 9,
+  "ticket_id": 22,
+  "attempt": 1,
+  "at": "2026-11-16T07:23:37",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500009",
+   "invoice_num": "AIS-88455",
+   "batch_name": "DLPM-US-ZIP-ZCL-20261116",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ },
+ {
+  "id": 10,
+  "ticket_id": 26,
+  "attempt": 1,
+  "at": "2026-11-16T07:23:37",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500010",
+   "invoice_num": "AIS-CM-1022",
+   "batch_name": "DLPM-US-ZIP-ZCL-20261116",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ },
+ {
+  "id": 11,
+  "ticket_id": 28,
+  "attempt": 1,
+  "at": "2026-11-16T07:23:38",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500011",
+   "invoice_num": "CEG-2026-11-4471",
+   "batch_name": "DLPM-US-ZIP-ZCL-20261116",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ },
+ {
+  "id": 12,
+  "ticket_id": 32,
+  "attempt": 1,
+  "at": "2026-11-16T07:23:38",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500012",
+   "invoice_num": "UPS-0000A12B34-466",
+   "batch_name": "DLPM-US-ZIP-ZCL-20261116",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ },
+ {
+  "id": 13,
+  "ticket_id": 35,
+  "attempt": 1,
+  "at": "2026-11-16T07:23:38",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500013",
+   "invoice_num": "HP-CM-0311",
+   "batch_name": "DLPM-US-ZIP-ZCL-20261116",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ },
+ {
+  "id": 14,
+  "ticket_id": 59,
+  "attempt": 1,
+  "at": "2026-11-16T07:23:54",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500014",
+   "invoice_num": "UPS-0000A12B34-467",
+   "batch_name": "DLPM-US-ZIP-ZCL-20261116",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ },
+ {
+  "id": 15,
+  "ticket_id": 60,
+  "attempt": 1,
+  "at": "2026-11-16T07:23:54",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500015",
+   "invoice_num": "UPS-0000A12B34-468",
+   "batch_name": "DLPM-US-ZIP-ZCL-20261116",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ },
+ {
+  "id": 16,
+  "ticket_id": 62,
+  "attempt": 1,
+  "at": "2026-11-16T07:23:54",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500016",
+   "invoice_num": "UPS-DM-2201",
+   "batch_name": "DLPM-US-ZIP-ZCL-20261116",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ },
+ {
+  "id": 17,
+  "ticket_id": 67,
+  "attempt": 1,
+  "at": "2026-12-04T12:14:56",
+  "status": "SUCCESS",
+  "error_type": null,
+  "response": {
+   "status": "SUCCESS",
+   "invoice_id": "500028",
+   "invoice_num": "AIS-90112",
+   "batch_name": "AP-US-ZIP-ZCL-20261204",
+   "ebs_status": "VALIDATED",
+   "holds": []
+  },
+  "resolution_status": "N/A",
+  "next_retry_at": null
+ }
+]

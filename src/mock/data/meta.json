@@ -1,0 +1,54 @@
+{
+ "seed_now": "2026-12-04T12:30:00",
+ "mailbox": "accountspayableus@zeusinc.com",
+ "categories": {
+  "INTAKE": {
+   "label": "Intake / attachment",
+   "owner_role": "processor"
+  },
+  "MISSING_DATA": {
+   "label": "Missing data",
+   "owner_role": "processor"
+  },
+  "VENDOR": {
+   "label": "Vendor mismatch / new vendor",
+   "owner_role": "processor"
+  },
+  "VENDOR_RULE": {
+   "label": "Vendor-specific rule",
+   "owner_role": "processor"
+  },
+  "DUPLICATE": {
+   "label": "Duplicate",
+   "owner_role": "supervisor"
+  },
+  "MATCHING": {
+   "label": "Matching variance",
+   "owner_role": "buyer"
+  },
+  "RECEIPT_MISSING": {
+   "label": "Receipt missing",
+   "owner_role": "receiver"
+  },
+  "GL_MAPPING": {
+   "label": "GL mapping",
+   "owner_role": "processor"
+  },
+  "APPROVAL": {
+   "label": "Approval pending / rejected",
+   "owner_role": "processor"
+  },
+  "CREDIT_NOTE": {
+   "label": "Credit note",
+   "owner_role": "processor"
+  },
+  "COMPLIANCE": {
+   "label": "Compliance / EBS hold",
+   "owner_role": "supervisor"
+  },
+  "POSTING": {
+   "label": "Posting error",
+   "owner_role": "processor"
+  }
+ }
+}

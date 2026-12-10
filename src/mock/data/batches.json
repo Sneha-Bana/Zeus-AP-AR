@@ -1,0 +1,26 @@
+[
+ {
+  "id": 1,
+  "name": "DLPM-US-ZIP-ZCL-20261116",
+  "group": "US-ZIP-ZCL",
+  "date": "2026-11-16",
+  "count": 15,
+  "total": 31976.6
+ },
+ {
+  "id": 2,
+  "name": "DLPM-CATHX-20261116",
+  "group": "CATHX",
+  "date": "2026-11-16",
+  "count": 1,
+  "total": 1926.0
+ },
+ {
+  "id": 3,
+  "name": "AP-US-ZIP-ZCL-20261204",
+  "group": "US-ZIP-ZCL",
+  "date": "2026-12-04",
+  "count": 1,
+  "total": 3575.0
+ }
+]

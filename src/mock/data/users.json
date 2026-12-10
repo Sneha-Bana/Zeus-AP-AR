@@ -1,0 +1,141 @@
+[
+ {
+  "username": "psharma",
+  "name": "Priya Sharma",
+  "roles": [
+   "processor"
+  ],
+  "entities": [],
+  "email": "psharma@zeusinc.com",
+  "out_of_office": false,
+  "delegate_to": null
+ },
+ {
+  "username": "jsmith",
+  "name": "James Smith",
+  "roles": [
+   "processor"
+  ],
+  "entities": [],
+  "email": "jsmith@zeusinc.com",
+  "out_of_office": false,
+  "delegate_to": null
+ },
+ {
+  "username": "kwalsh",
+  "name": "Kate Walsh",
+  "roles": [
+   "processor",
+   "receiver"
+  ],
+  "entities": [
+   "CATHX"
+  ],
+  "email": "kwalsh@zeusinc.com",
+  "out_of_office": false,
+  "delegate_to": null
+ },
+ {
+  "username": "sgarcia",
+  "name": "Sofia Garcia",
+  "roles": [
+   "supervisor",
+   "processor"
+  ],
+  "entities": [],
+  "email": "sgarcia@zeusinc.com",
+  "out_of_office": false,
+  "delegate_to": null
+ },
+ {
+  "username": "mreyes",
+  "name": "Maria Reyes",
+  "roles": [
+   "approver"
+  ],
+  "entities": [],
+  "email": "mreyes@zeusinc.com",
+  "out_of_office": false,
+  "delegate_to": "dchen"
+ },
+ {
+  "username": "dchen",
+  "name": "David Chen",
+  "roles": [
+   "approver"
+  ],
+  "entities": [],
+  "email": "dchen@zeusinc.com",
+  "out_of_office": false,
+  "delegate_to": "mreyes"
+ },
+ {
+  "username": "lgrant",
+  "name": "Laura Grant",
+  "roles": [
+   "approver"
+  ],
+  "entities": [
+   "CATHX"
+  ],
+  "email": "lgrant@zeusinc.com",
+  "out_of_office": false,
+  "delegate_to": null
+ },
+ {
+  "username": "tnguyen",
+  "name": "Tom Nguyen",
+  "roles": [
+   "buyer"
+  ],
+  "entities": [],
+  "email": "tnguyen@zeusinc.com",
+  "out_of_office": false,
+  "delegate_to": null
+ },
+ {
+  "username": "kbrown",
+  "name": "Kevin Brown",
+  "roles": [
+   "receiver"
+  ],
+  "entities": [],
+  "email": "kbrown@zeusinc.com",
+  "out_of_office": false,
+  "delegate_to": null
+ },
+ {
+  "username": "aadmin",
+  "name": "Alex Morgan",
+  "roles": [
+   "admin"
+  ],
+  "entities": [],
+  "email": "aadmin@zeusinc.com",
+  "out_of_office": false,
+  "delegate_to": null
+ },
+ {
+  "username": "rpatel",
+  "name": "Ravi Patel",
+  "roles": [
+   "admin",
+   "supervisor"
+  ],
+  "entities": [],
+  "email": "rpatel@zeusinc.com",
+  "out_of_office": false,
+  "delegate_to": null
+ },
+ {
+  "username": "mlee",
+  "name": "Morgan Lee",
+  "roles": [
+   "management"
+  ],
+  "entities": [],
+  "email": "mlee@zeusinc.com",
+  "out_of_office": false,
+  "delegate_to": null
+ }
+]

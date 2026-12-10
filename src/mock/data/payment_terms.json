@@ -1,0 +1,28 @@
+[
+ {
+  "name": "Net 30",
+  "due_days": 30
+ },
+ {
+  "name": "Net 45",
+  "due_days": 45
+ },
+ {
+  "name": "Net 60",
+  "due_days": 60
+ },
+ {
+  "name": "Immediate",
+  "due_days": 0
+ },
+ {
+  "name": "2/10 Net 30",
+  "due_days": 30,
+  "discount_pct": 2,
+  "discount_days": 10
+ },
+ {
+  "name": "Net 90",
+  "due_days": 90
+ }
+]

@@ -1,0 +1,1269 @@
+[
+ {
+  "id": 1,
+  "message_id": "<179481365439.27420.13314752553399142123@sim.local>",
+  "sender": "billing@vendor.example",
+  "subject": "Invoice attached",
+  "body": "Please find our invoice attached.\n",
+  "received_at": "2026-11-16T01:50:54",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "7ad4bc8d-9165-4927-9186-2f0a6f616d25__51__15092026__PO__Normal__US-PO-M-7619.pdf",
+    "content_type": "application/pdf",
+    "size": 78839,
+    "index": 0
+   },
+   {
+    "name": "bbc1ef0c-7ae0-4b2e-9729-02b3b82c89df__51__06082026__PO__Normal__US-PO-M-7158.pdf",
+    "content_type": "application/pdf",
+    "size": 151668,
+    "index": 1
+   },
+   {
+    "name": "f0b4fd52-8032-45ae-8bde-e608cd961ff8__51__19082026__PO__Normal__US-PO-M-7309.pdf",
+    "content_type": "application/pdf",
+    "size": 35037,
+    "index": 2
+   },
+   {
+    "name": "1af56446-ecae-48ed-bd52-5eef4e2c7921__51__04052026__PO__Normal__US-PO-M-6116.pdf",
+    "content_type": "application/pdf",
+    "size": 79743,
+    "index": 3
+   },
+   {
+    "name": "640b6fd5-5e52-4875-bad4-2f6820e0589a__51__03082026__PO__Normal__US-PO-M-7128.pdf",
+    "content_type": "application/pdf",
+    "size": 56089,
+    "index": 4
+   }
+  ],
+  "sample": null,
+  "status": "PROCESSED"
+ },
+ {
+  "id": 2,
+  "message_id": "<179450886919.1191.12954211813928351522.01po3waymatchclean@vendor.example>",
+  "sender": "billing@apexindustrial.example",
+  "subject": "Invoice AIS-88410 from Apex Industrial Supply Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-09T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "AIS-88410.pdf",
+    "content_type": "application/pdf",
+    "size": 1994,
+    "index": 0
+   }
+  ],
+  "sample": "01_po_3way_match_clean.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 3,
+  "message_id": "<179450886919.1191.962257435386822562.02popricevariance@vendor.example>",
+  "sender": "billing@apexindustrial.example",
+  "subject": "Invoice AIS-88415 from Apex Industrial Supply Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-09T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "AIS-88415.pdf",
+    "content_type": "application/pdf",
+    "size": 1853,
+    "index": 0
+   }
+  ],
+  "sample": "02_po_price_variance.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 4,
+  "message_id": "<179450886919.1191.8117325020578178989.03popartialreceiptwait@vendor.example>",
+  "sender": "ar@precisiontubing.example",
+  "subject": "Invoice PTC-55012 from Precision Tubing Components LLC",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-09T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "PTC-55012.pdf",
+    "content_type": "application/pdf",
+    "size": 1912,
+    "index": 0
+   }
+  ],
+  "sample": "03_po_partial_receipt_wait.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 5,
+  "message_id": "<179450886919.1191.6731248394073987797.04ponoreceipt@vendor.example>",
+  "sender": "ar@precisiontubing.example",
+  "subject": "Invoice PTC-55019 from Precision Tubing Components LLC",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-10T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "PTC-55019.pdf",
+    "content_type": "application/pdf",
+    "size": 1849,
+    "index": 0
+   }
+  ],
+  "sample": "04_po_no_receipt.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 6,
+  "message_id": "<179450886920.1191.13692588930181610893.05pooverbilling@vendor.example>",
+  "sender": "billing@apexindustrial.example",
+  "subject": "Invoice AIS-88420 from Apex Industrial Supply Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-10T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "AIS-88420.pdf",
+    "content_type": "application/pdf",
+    "size": 1853,
+    "index": 0
+   }
+  ],
+  "sample": "05_po_over_billing.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 7,
+  "message_id": "<179450886920.1191.10062970274963365420.06poafterclosure@vendor.example>",
+  "sender": "billing@apexindustrial.example",
+  "subject": "Invoice AIS-88421 from Apex Industrial Supply Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-10T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "AIS-88421.pdf",
+    "content_type": "application/pdf",
+    "size": 1848,
+    "index": 0
+   }
+  ],
+  "sample": "06_po_after_closure.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 8,
+  "message_id": "<179450886920.1191.644962132310455119.07poservice2way@vendor.example>",
+  "sender": "invoices@meridianlab.example",
+  "subject": "Invoice MLS-2026-1107 from Meridian Lab Services Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-10T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "MLS-2026-1107.pdf",
+    "content_type": "application/pdf",
+    "size": 1868,
+    "index": 0
+   }
+  ],
+  "sample": "07_po_service_2way.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 9,
+  "message_id": "<179450886920.1191.10724953663547030677.08poblanketreleaseresin@vendor.example>",
+  "sender": "ar@polymerresin.example",
+  "subject": "Invoice PRP-30988 from Polymer Resin Partners Inc",
+  "body": "Invoice and packing slip attached for release 3.\n",
+  "received_at": "2026-11-10T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "PRP-30988.pdf",
+    "content_type": "application/pdf",
+    "size": 2468,
+    "index": 0
+   }
+  ],
+  "sample": "08_po_blanket_release_resin.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 10,
+  "message_id": "<179450886920.1191.6864301618758766859.09poresinmissingpackingslip@vendor.example>",
+  "sender": "billing@alliedresin.example",
+  "subject": "Invoice ART-7713 from Allied Resin Technologies Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-10T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "ART-7713.pdf",
+    "content_type": "application/pdf",
+    "size": 1845,
+    "index": 0
+   }
+  ],
+  "sample": "09_po_resin_missing_packing_slip.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 11,
+  "message_id": "<179450886921.1191.18234743539995237110.10pocathxtax@vendor.example>",
+  "sender": "ar@biopolymermed.example",
+  "subject": "Invoice BMS-20419 from BioPolymer Medical Supplies Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-10T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "BMS-20419.pdf",
+    "content_type": "application/pdf",
+    "size": 1907,
+    "index": 0
+   }
+  ],
+  "sample": "10_po_cathx_tax.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 12,
+  "message_id": "<179450886921.1191.4359545608603304650.11powilscotspecial@vendor.example>",
+  "sender": "billing@wilscot.example",
+  "subject": "Invoice WMO-114470 from Wilscot Mobile Offices Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-10T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "WMO-114470.pdf",
+    "content_type": "application/pdf",
+    "size": 1874,
+    "index": 0
+   }
+  ],
+  "sample": "11_po_wilscot_special.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 13,
+  "message_id": "<179450886921.1191.3834348415319430130.12pocreditcardvendor@vendor.example>",
+  "sender": "invoices@industrialexpress.example",
+  "subject": "Invoice IES-664120 from Industrial Express Supply Co",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-11T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "IES-664120.pdf",
+    "content_type": "application/pdf",
+    "size": 1840,
+    "index": 0
+   }
+  ],
+  "sample": "12_po_credit_card_vendor.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 14,
+  "message_id": "<179450886921.1191.16206900931577182105.13poglnotinentity@vendor.example>",
+  "sender": "billing@apexindustrial.example",
+  "subject": "Invoice AIS-88430 from Apex Industrial Supply Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-11T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "AIS-88430.pdf",
+    "content_type": "application/pdf",
+    "size": 1850,
+    "index": 0
+   }
+  ],
+  "sample": "13_po_gl_not_in_entity.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 15,
+  "message_id": "<179450886921.1191.6202780211250795460.14pomultipleinvoices1@vendor.example>",
+  "sender": "billing@apexindustrial.example",
+  "subject": "Invoice AIS-88440 from Apex Industrial Supply Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-11T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "AIS-88440.pdf",
+    "content_type": "application/pdf",
+    "size": 1847,
+    "index": 0
+   }
+  ],
+  "sample": "14_po_multiple_invoices_1.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 16,
+  "message_id": "<179450886922.1191.5602443260594697410.15pomultipleinvoices2@vendor.example>",
+  "sender": "billing@apexindustrial.example",
+  "subject": "Invoice AIS-88441 from Apex Industrial Supply Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-11T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "AIS-88441.pdf",
+    "content_type": "application/pdf",
+    "size": 1847,
+    "index": 0
+   }
+  ],
+  "sample": "15_po_multiple_invoices_2.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 17,
+  "message_id": "<179450886922.1191.7333816989575194761.16poamended@vendor.example>",
+  "sender": "billing@apexindustrial.example",
+  "subject": "Invoice AIS-88450 from Apex Industrial Supply Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-11T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "AIS-88450.pdf",
+    "content_type": "application/pdf",
+    "size": 1869,
+    "index": 0
+   }
+  ],
+  "sample": "16_po_amended.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 18,
+  "message_id": "<179450886922.1191.2042165255114333843.17pomultishiptoincoterms@vendor.example>",
+  "sender": "billing@apexindustrial.example",
+  "subject": "Invoice AIS-88455 from Apex Industrial Supply Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-11T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "AIS-88455.pdf",
+    "content_type": "application/pdf",
+    "size": 1920,
+    "index": 0
+   }
+  ],
+  "sample": "17_po_multi_shipto_incoterms.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 19,
+  "message_id": "<179450886922.1191.1328458457411772335.18powrongponumber@vendor.example>",
+  "sender": "billing@apexindustrial.example",
+  "subject": "Invoice AIS-88460 from Apex Industrial Supply Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-11T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "AIS-88460.pdf",
+    "content_type": "application/pdf",
+    "size": 1844,
+    "index": 0
+   }
+  ],
+  "sample": "18_po_wrong_po_number.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 20,
+  "message_id": "<179450886922.1191.15249366754818940452.19polinenotonpo@vendor.example>",
+  "sender": "billing@apexindustrial.example",
+  "subject": "Invoice AIS-88465 from Apex Industrial Supply Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-11T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "AIS-88465.pdf",
+    "content_type": "application/pdf",
+    "size": 1889,
+    "index": 0
+   }
+  ],
+  "sample": "19_po_line_not_on_po.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 21,
+  "message_id": "<179450886923.1191.5715773679214638239.20poremittomismatch@vendor.example>",
+  "sender": "ar@precisiontubing.example",
+  "subject": "Invoice PTC-55031 from Precision Tubing Components LLC",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "PTC-55031.pdf",
+    "content_type": "application/pdf",
+    "size": 1873,
+    "index": 0
+   }
+  ],
+  "sample": "20_po_remit_to_mismatch.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 22,
+  "message_id": "<179450886923.1191.10475388042369023898.21pocreditmemo@vendor.example>",
+  "sender": "billing@apexindustrial.example",
+  "subject": "Invoice AIS-CM-1022 from Apex Industrial Supply Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "AIS-CM-1022.pdf",
+    "content_type": "application/pdf",
+    "size": 1898,
+    "index": 0
+   }
+  ],
+  "sample": "21_po_credit_memo.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 23,
+  "message_id": "<179450886923.1191.3243231420191557479.22poduplicatealreadypaid@vendor.example>",
+  "sender": "billing@apexindustrial.example",
+  "subject": "Invoice AIS-87990 from Apex Industrial Supply Inc",
+  "body": "Duplicate copy of our invoice attached for your records.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "AIS-87990.pdf",
+    "content_type": "application/pdf",
+    "size": 1857,
+    "index": 0
+   }
+  ],
+  "sample": "22_po_duplicate_already_paid.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 24,
+  "message_id": "<179450886923.1191.9922592977184059184.23utilityelectricautoapprove@vendor.example>",
+  "sender": "ebill@carolinaelectric.example",
+  "subject": "Invoice CEG-2026-11-4471 from Carolina Electric & Gas Co",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-09T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "CEG-2026-11-4471.pdf",
+    "content_type": "application/pdf",
+    "size": 2002,
+    "index": 0
+   }
+  ],
+  "sample": "23_utility_electric_auto_approve.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 25,
+  "message_id": "<179450886923.1191.3712751408693344565.24utilityelectricresentduplicate@vendor.example>",
+  "sender": "ebill@carolinaelectric.example",
+  "subject": "Invoice CEG-2026-11-4471 from Carolina Electric & Gas Co",
+  "body": "Resending in case you did not receive it.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "CEG-2026-11-4471.pdf",
+    "content_type": "application/pdf",
+    "size": 2002,
+    "index": 0
+   }
+  ],
+  "sample": "24_utility_electric_resent_duplicate.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 26,
+  "message_id": "<179450886924.1191.18131317530222045754.25utilitywaternoinvoicenumber@vendor.example>",
+  "sender": "billing@orangeburgdpu.example",
+  "subject": "Your utility bill is ready",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-10T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "invoice.pdf",
+    "content_type": "application/pdf",
+    "size": 1890,
+    "index": 0
+   }
+  ],
+  "sample": "25_utility_water_no_invoice_number.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 27,
+  "message_id": "<179450886924.1191.4008395124514254185.26freightfedexmultiinvoicepdf@vendor.example>",
+  "sender": "invoicing@fedex.example",
+  "subject": "FedEx invoices - week 44",
+  "body": "Attached are 3 invoices in one file.\n",
+  "received_at": "2026-11-09T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "FedEx_week44.pdf",
+    "content_type": "application/pdf",
+    "size": 3722,
+    "index": 0
+   }
+  ],
+  "sample": "26_freight_fedex_multi_invoice_pdf.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 28,
+  "message_id": "<179450886924.1191.9516580338064811608.27freightups@vendor.example>",
+  "sender": "billing@ups.example",
+  "subject": "Invoice UPS-0000A12B34-466 from UPS",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-10T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "UPS-0000A12B34-466.pdf",
+    "content_type": "application/pdf",
+    "size": 1943,
+    "index": 0
+   }
+  ],
+  "sample": "27_freight_ups.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 29,
+  "message_id": "<179450886924.1191.13269104780412505905.28legalmultilevelapproval@vendor.example>",
+  "sender": "accounts@hartwellpierce.example",
+  "subject": "Invoice HP-2026-1104 from Hartwell & Pierce LLP",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-09T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "HP-2026-1104.pdf",
+    "content_type": "application/pdf",
+    "size": 1950,
+    "index": 0
+   }
+  ],
+  "sample": "28_legal_multi_level_approval.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 30,
+  "message_id": "<179450886925.1191.16692479283634815187.29legalsingleapproval@vendor.example>",
+  "sender": "accounts@hartwellpierce.example",
+  "subject": "Invoice HP-2026-1105 from Hartwell & Pierce LLP",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-09T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "HP-2026-1105.pdf",
+    "content_type": "application/pdf",
+    "size": 1935,
+    "index": 0
+   }
+  ],
+  "sample": "29_legal_single_approval.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 31,
+  "message_id": "<179450886925.1191.3019183889611133911.30legalcreditmemo@vendor.example>",
+  "sender": "accounts@hartwellpierce.example",
+  "subject": "Invoice HP-CM-0311 from Hartwell & Pierce LLP",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-10T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "HP-CM-0311.pdf",
+    "content_type": "application/pdf",
+    "size": 1964,
+    "index": 0
+   }
+  ],
+  "sample": "30_legal_credit_memo.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 32,
+  "message_id": "<179450886925.1191.7285818670988807108.31auditmultientityallocation@vendor.example>",
+  "sender": "billing@summitaudit.example",
+  "subject": "Invoice SAP-1206 from Summit Audit Partners LLP",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-10T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "SAP-1206.pdf",
+    "content_type": "application/pdf",
+    "size": 1929,
+    "index": 0
+   }
+  ],
+  "sample": "31_audit_multi_entity_allocation.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 33,
+  "message_id": "<179450886925.1191.3164432842220230229.32auditsameamountdiffnumber@vendor.example>",
+  "sender": "billing@summitaudit.example",
+  "subject": "Invoice SAP-1207 from Summit Audit Partners LLP",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-10T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "SAP-1207.pdf",
+    "content_type": "application/pdf",
+    "size": 1903,
+    "index": 0
+   }
+  ],
+  "sample": "32_audit_same_amount_diff_number.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 34,
+  "message_id": "<179450886925.1191.12702230934556641755.33marketingfuturedated@vendor.example>",
+  "sender": "finance@brightpath.example",
+  "subject": "Invoice BPM-5521 from BrightPath Marketing Agency",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-10T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "BPM-5521.pdf",
+    "content_type": "application/pdf",
+    "size": 1909,
+    "index": 0
+   }
+  ],
+  "sample": "33_marketing_future_dated.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 35,
+  "message_id": "<179450886926.1191.3035272953739052391.34marketinghighvalue@vendor.example>",
+  "sender": "finance@brightpath.example",
+  "subject": "Invoice BPM-5522 from BrightPath Marketing Agency",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-10T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "BPM-5522.pdf",
+    "content_type": "application/pdf",
+    "size": 1898,
+    "index": 0
+   }
+  ],
+  "sample": "34_marketing_high_value.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 36,
+  "message_id": "<179450886926.1191.17393760346777015106.35rent@vendor.example>",
+  "sender": "leasing@oip.example",
+  "subject": "Invoice OIP-2026-12 from Orangeburg Industrial Properties LLC",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-11T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "OIP-2026-12.pdf",
+    "content_type": "application/pdf",
+    "size": 1917,
+    "index": 0
+   }
+  ],
+  "sample": "35_rent.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 37,
+  "message_id": "<179450886926.1191.5882823269785540233.36prepaymentdeposit@vendor.example>",
+  "sender": "leasing@oip.example",
+  "subject": "Invoice OIP-DEP-0042 from Orangeburg Industrial Properties LLC",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-11T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "OIP-DEP-0042.pdf",
+    "content_type": "application/pdf",
+    "size": 1950,
+    "index": 0
+   }
+  ],
+  "sample": "36_prepayment_deposit.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 38,
+  "message_id": "<179450886926.1191.13920366605496424508.37insurancepremium@vendor.example>",
+  "sender": "billing@keystoneins.example",
+  "subject": "Invoice KIG-P-77310 from Keystone Insurance Group",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-11T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "KIG-P-77310.pdf",
+    "content_type": "application/pdf",
+    "size": 1935,
+    "index": 0
+   }
+  ],
+  "sample": "37_insurance_premium.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 39,
+  "message_id": "<179450886932.1191.11903316016302524942.38gymexcelinvoice@vendor.example>",
+  "sender": "accounts@peakfitness.example",
+  "subject": "Invoice PFC-1188 - corporate membership",
+  "body": "Invoice attached as a spreadsheet.\n",
+  "received_at": "2026-11-11T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "PFC-1188.xlsx",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "size": 5179,
+    "index": 0
+   }
+  ],
+  "sample": "38_gym_excel_invoice.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 40,
+  "message_id": "<179450886932.1191.2014879722663232113.39governmentfee@vendor.example>",
+  "sender": "permits@scdhec.example",
+  "subject": "Invoice DHEC-AQ-26-3301 from SC Department of Health and Environmental Control",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-11T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "DHEC-AQ-26-3301.pdf",
+    "content_type": "application/pdf",
+    "size": 1924,
+    "index": 0
+   }
+  ],
+  "sample": "39_government_fee.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 41,
+  "message_id": "<179450886933.1191.17291215348172593277.40intercompany@vendor.example>",
+  "sender": "finance@zeus-ireland.example",
+  "subject": "Invoice ZIPIL-IC-2026-031 from Zeus Industrial Products Ireland Limited",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "ZIPIL-IC-2026-031.pdf",
+    "content_type": "application/pdf",
+    "size": 1933,
+    "index": 0
+   }
+  ],
+  "sample": "40_intercompany.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 42,
+  "message_id": "<179450886933.1191.9282225542117942069.41foreigncurrencyeurwire@vendor.example>",
+  "sender": "rechnung@novatech.example",
+  "subject": "Invoice NT-2026-04471 from NovaTech Instruments GmbH",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "NT-2026-04471.pdf",
+    "content_type": "application/pdf",
+    "size": 1995,
+    "index": 0
+   }
+  ],
+  "sample": "41_foreign_currency_eur_wire.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 43,
+  "message_id": "<179450886933.1191.2792793551191662431.42prfboardmember@vendor.example>",
+  "sender": "corpsec@zeusinc.com",
+  "subject": "Payment request form - board fee",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "PRF-2026-0188.pdf",
+    "content_type": "application/pdf",
+    "size": 1960,
+    "index": 0
+   }
+  ],
+  "sample": "42_prf_board_member.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 44,
+  "message_id": "<179450886933.1191.6380126211371492418.43prfemployeevendor@vendor.example>",
+  "sender": "dortiz@zeusinc.com",
+  "subject": "Payment request - wellness reimbursement",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "PRF-2026-0191.pdf",
+    "content_type": "application/pdf",
+    "size": 1947,
+    "index": 0
+   }
+  ],
+  "sample": "43_prf_employee_vendor.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 45,
+  "message_id": "<179450886933.1191.17887304475194631112.44checkrequest@vendor.example>",
+  "sender": "facilities@zeusinc.com",
+  "subject": "Check request - sponsorship",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "CR-2026-0057.pdf",
+    "content_type": "application/pdf",
+    "size": 1914,
+    "index": 0
+   }
+  ],
+  "sample": "44_check_request.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 46,
+  "message_id": "<179450886934.1191.9331198231035064052.45newvendor@vendor.example>",
+  "sender": "billing@blueridgecal.example",
+  "subject": "Invoice BRC-1009 from Blue Ridge Calibration Services",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "BRC-1009.pdf",
+    "content_type": "application/pdf",
+    "size": 1913,
+    "index": 0
+   }
+  ],
+  "sample": "45_new_vendor.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 47,
+  "message_id": "<179450886934.1191.13339096363540082908.46inactivevendor@vendor.example>",
+  "sender": "ar@olddominionpack.example",
+  "subject": "Invoice ODP-33190 from Old Dominion Packaging Corp",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "ODP-33190.pdf",
+    "content_type": "application/pdf",
+    "size": 1910,
+    "index": 0
+   }
+  ],
+  "sample": "46_inactive_vendor.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 48,
+  "message_id": "<179450886934.1191.13572511242789257283.47vendorcreationpending@vendor.example>",
+  "sender": "ar@granitetooling.example",
+  "subject": "Invoice GST-4410 from Granite State Tooling Inc",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "GST-4410.pdf",
+    "content_type": "application/pdf",
+    "size": 1890,
+    "index": 0
+   }
+  ],
+  "sample": "47_vendor_creation_pending.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 49,
+  "message_id": "<179450886934.1191.1572152032199679590.48fixedasset@vendor.example>",
+  "sender": "invoices@industrialexpress.example",
+  "subject": "Invoice IES-664188 from Industrial Express Supply Co",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "IES-664188.pdf",
+    "content_type": "application/pdf",
+    "size": 1904,
+    "index": 0
+   }
+  ],
+  "sample": "48_fixed_asset.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 50,
+  "message_id": "<179450886934.1191.8723111115893281414.49missingamount@vendor.example>",
+  "sender": "finance@brightpath.example",
+  "subject": "Invoice BPM-5530 from BrightPath Marketing Agency",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "BPM-5530.pdf",
+    "content_type": "application/pdf",
+    "size": 1824,
+    "index": 0
+   }
+  ],
+  "sample": "49_missing_amount.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 51,
+  "message_id": "<179450886940.1191.11220451263108694492.50scannedimagepdf@vendor.example>",
+  "sender": "leasing@oip.example",
+  "subject": "Invoice OIP-2026-11B (scanned)",
+  "body": "Scanned copy attached.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "scan_0042.pdf",
+    "content_type": "application/pdf",
+    "size": 88363,
+    "index": 0
+   }
+  ],
+  "sample": "50_scanned_image_pdf.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 52,
+  "message_id": "<179450886942.1191.11325408998042976913.51handwritteninvoice@vendor.example>",
+  "sender": "frontdesk@peakfitness.example",
+  "subject": "Invoice for towels service",
+  "body": "Handwritten invoice photo attached.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "handwritten_invoice.png",
+    "content_type": "image/png",
+    "size": 48768,
+    "index": 0
+   }
+  ],
+  "sample": "51_handwritten_invoice.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 53,
+  "message_id": "<179450886942.1191.7738783516007788285.52corruptattachment@vendor.example>",
+  "sender": "ar@apexindustrial.example",
+  "subject": "Invoice AIS-88470",
+  "body": "Invoice attached.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "AIS-88470.pdf",
+    "content_type": "application/pdf",
+    "size": 43,
+    "index": 0
+   }
+  ],
+  "sample": "52_corrupt_attachment.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 54,
+  "message_id": "<179450886942.1191.4674807970264972129.53missingattachment@vendor.example>",
+  "sender": "billing@summitaudit.example",
+  "subject": "Invoice SAP-1210 attached",
+  "body": "Please find our invoice attached for advisory services.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.8,
+  "attachments": [],
+  "sample": "53_missing_attachment.eml",
+  "status": "EXCEPTION"
+ },
+ {
+  "id": 55,
+  "message_id": "<179450886942.1191.15072311488300202329.54multipleattachments@vendor.example>",
+  "sender": "billing@ups.example",
+  "subject": "UPS invoices 466/467",
+  "body": "Two invoices attached.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "UPS-467.pdf",
+    "content_type": "application/pdf",
+    "size": 1923,
+    "index": 0
+   },
+   {
+    "name": "UPS-468.pdf",
+    "content_type": "application/pdf",
+    "size": 1924,
+    "index": 1
+   }
+  ],
+  "sample": "54_multiple_attachments.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 56,
+  "message_id": "<179450886942.1191.16549790620237098442.55portalinvoiceaicoding@vendor.example>",
+  "sender": "noreply@supplierlink-portal.example",
+  "subject": "SupplierLink: new invoice MLS-2026-1131 submitted",
+  "body": "A supplier submitted an invoice through the portal.\n",
+  "received_at": "2026-11-13T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "MLS-2026-1131.pdf",
+    "content_type": "application/pdf",
+    "size": 1908,
+    "index": 0
+   }
+  ],
+  "sample": "55_portal_invoice_ai_coding.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 57,
+  "message_id": "<179450886943.1191.10933850384530024277.56debitmemo@vendor.example>",
+  "sender": "billing@ups.example",
+  "subject": "Invoice UPS-DM-2201 from UPS",
+  "body": "Please find attached our invoice.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "UPS-DM-2201.pdf",
+    "content_type": "application/pdf",
+    "size": 1939,
+    "index": 0
+   }
+  ],
+  "sample": "56_debit_memo.eml",
+  "status": "PROCESSED"
+ },
+ {
+  "id": 58,
+  "message_id": "<179450886943.1191.1619922654565859538.60vendorquery@vendor.example>",
+  "sender": "ar@apexindustrial.example",
+  "subject": "Payment status of invoice AIS-88123",
+  "body": "Hello, could you tell us when will invoice AIS-88123 be paid? It is now past due.\n",
+  "received_at": "2026-11-09T09:15:00",
+  "intent": "VENDOR_QUERY",
+  "intent_confidence": 0.85,
+  "attachments": [],
+  "sample": "60_vendor_query.eml",
+  "status": "TRACKED"
+ },
+ {
+  "id": 59,
+  "message_id": "<179450886943.1191.1424781938409254171.61vendorstatement@vendor.example>",
+  "sender": "ar@precisiontubing.example",
+  "subject": "Statement of account - October 2026",
+  "body": "Please find our statement of account with open items for reconciliation.\n",
+  "received_at": "2026-11-10T09:15:00",
+  "intent": "VENDOR_RECONCILIATION",
+  "intent_confidence": 0.9,
+  "attachments": [
+   {
+    "name": "statement_oct.pdf",
+    "content_type": "application/pdf",
+    "size": 1619,
+    "index": 0
+   }
+  ],
+  "sample": "61_vendor_statement.eml",
+  "status": "TRACKED"
+ },
+ {
+  "id": 60,
+  "message_id": "<179450886943.1191.5120925984667153689.62vendormasterrequest@vendor.example>",
+  "sender": "onboarding@newsupplier.example",
+  "subject": "New vendor setup - W-9 attached",
+  "body": "Please set us up as a new vendor. Our W-9 and bank details are attached.\n",
+  "received_at": "2026-11-11T09:15:00",
+  "intent": "VENDOR_MASTER_REQUEST",
+  "intent_confidence": 0.9,
+  "attachments": [
+   {
+    "name": "W9_form.pdf",
+    "content_type": "application/pdf",
+    "size": 1589,
+    "index": 0
+   }
+  ],
+  "sample": "62_vendor_master_request.eml",
+  "status": "TRACKED"
+ },
+ {
+  "id": 61,
+  "message_id": "<179450886943.1191.16142588910632348762.63unassignednewsletter@vendor.example>",
+  "sender": "news@industryweekly.example",
+  "subject": "Industry Weekly - November edition",
+  "body": "This week: supply chain outlook for 2027.\n",
+  "received_at": "2026-11-12T09:15:00",
+  "intent": "UNASSIGNED",
+  "intent_confidence": 0.5,
+  "attachments": [],
+  "sample": "63_unassigned_newsletter.eml",
+  "status": "TRACKED"
+ },
+ {
+  "id": 62,
+  "message_id": "<179638649552.1072.2275435814930782811@sim.local>",
+  "sender": "billing@vendor.example",
+  "subject": "Invoice attached",
+  "body": "Please find our invoice attached.\n",
+  "received_at": "2026-12-04T06:44:55",
+  "intent": "INVOICE",
+  "intent_confidence": 0.95,
+  "attachments": [
+   {
+    "name": "1_Straight_Through_Apex_Industrial_Invoice_AIS-90112.pdf",
+    "content_type": "application/pdf",
+    "size": 2671,
+    "index": 0
+   },
+   {
+    "name": "2_Price_Variance_Polymer_Resin_Partners_Invoice_PRP-30417.pdf",
+    "content_type": "application/pdf",
+    "size": 3482,
+    "index": 1
+   },
+   {
+    "name": "3_Wrong_PO_Meridian_Lab_Services_Invoice_MLS-2026-1192.pdf",
+    "content_type": "application/pdf",
+    "size": 2673,
+    "index": 2
+   },
+   {
+    "name": "4_Receipt_Missing_Precision_Tubing_Invoice_PTC-55210.pdf",
+    "content_type": "application/pdf",
+    "size": 2634,
+    "index": 3
+   }
+  ],
+  "sample": null,
+  "status": "PROCESSED"
+ }
+]

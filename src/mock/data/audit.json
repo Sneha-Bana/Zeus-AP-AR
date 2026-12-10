@@ -1,0 +1,6493 @@
+[
+ {
+  "id": 1,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "1",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice attached",
+   "from": "billing@vendor.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 2,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000001",
+  "ticket_id": 1,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 0,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.75,
+    "due_date": 0.4,
+    "po_number": 0.97,
+    "payment_terms": 0.0,
+    "currency": 0.6,
+    "remit_to": 0.0,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.75,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 3,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "PO_FOUND_IN_EBS",
+  "object_type": "ticket",
+  "object_id": "AP-000001",
+  "ticket_id": 1,
+  "details": {
+   "po": "195886",
+   "read_as": "195",
+   "score": 3.0
+  }
+ },
+ {
+  "id": 4,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000001",
+  "ticket_id": 1,
+  "details": {
+   "from": "NEW",
+   "to": "VALIDATION_PENDING"
+  }
+ },
+ {
+  "id": 5,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000001",
+  "ticket_id": 1,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 6,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000002",
+  "ticket_id": 2,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 11,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.75,
+    "invoice_date": 0.75,
+    "due_date": 0.75,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.97,
+    "remit_to": 0.0,
+    "account_number": 0.97,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.75,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 7,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "PO_FOUND_IN_EBS",
+  "object_type": "ticket",
+  "object_id": "AP-000002",
+  "ticket_id": 2,
+  "details": {
+   "po": "196582",
+   "read_as": null,
+   "score": 3.5
+  }
+ },
+ {
+  "id": 8,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000002",
+  "ticket_id": 2,
+  "details": {
+   "from": "NEW",
+   "to": "VALIDATION_PENDING"
+  }
+ },
+ {
+  "id": 9,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000002",
+  "ticket_id": 2,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 10,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000003",
+  "ticket_id": 3,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 0,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.0,
+    "invoice_date": 0.5,
+    "due_date": 0.0,
+    "po_number": 0.75,
+    "payment_terms": 0.97,
+    "currency": 0.6,
+    "remit_to": 0.0,
+    "account_number": 0.97,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.75,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 11,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000003",
+  "ticket_id": 3,
+  "details": {
+   "category": "MISSING_DATA",
+   "code": "MISSING_INVOICE_NUMBER",
+   "message": "Invoice number is missing",
+   "stage": "VALIDATION"
+  }
+ },
+ {
+  "id": 12,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000003",
+  "ticket_id": 3,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "MISSING_DATA"
+  }
+ },
+ {
+  "id": 13,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000003",
+  "ticket_id": 3,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 14,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000004",
+  "ticket_id": 4,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 2,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.0,
+    "invoice_date": 0.75,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.0,
+    "currency": 0.6,
+    "remit_to": 0.0,
+    "account_number": 0.97,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.75,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 15,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "PO_FOUND_IN_EBS",
+  "object_type": "ticket",
+  "object_id": "AP-000004",
+  "ticket_id": 4,
+  "details": {
+   "po": "196166",
+   "read_as": null,
+   "score": 3.0
+  }
+ },
+ {
+  "id": 16,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000004",
+  "ticket_id": 4,
+  "details": {
+   "category": "MISSING_DATA",
+   "code": "MISSING_INVOICE_NUMBER",
+   "message": "Invoice number is missing",
+   "stage": "VALIDATION"
+  }
+ },
+ {
+  "id": 17,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000004",
+  "ticket_id": 4,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "MISSING_DATA"
+  }
+ },
+ {
+  "id": 18,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000004",
+  "ticket_id": 4,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 19,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000005",
+  "ticket_id": 5,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.0,
+    "invoice_date": 0.75,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.0,
+    "currency": 0.85,
+    "remit_to": 0.0,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.75,
+    "tax_amount": 0.97,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 20,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000005",
+  "ticket_id": 5,
+  "details": {
+   "category": "MISSING_DATA",
+   "code": "MISSING_INVOICE_NUMBER",
+   "message": "Invoice number is missing",
+   "stage": "VALIDATION"
+  }
+ },
+ {
+  "id": 21,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000005",
+  "ticket_id": 5,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "MISSING_DATA"
+  }
+ },
+ {
+  "id": 22,
+  "at": "2026-11-16T07:20:55",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000005",
+  "ticket_id": 5,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 23,
+  "at": "2026-11-16T07:22:51",
+  "actor": "jsmith",
+  "action": "VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000002",
+  "ticket_id": 2,
+  "details": {}
+ },
+ {
+  "id": 24,
+  "at": "2026-11-16T07:22:51",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000002",
+  "ticket_id": 2,
+  "details": {
+   "category": "MATCHING",
+   "code": "OVER_BILLING",
+   "message": "Line 6: invoiced 3275 but only 100 of 100 left to bill on PO line 1",
+   "stage": "MATCH"
+  }
+ },
+ {
+  "id": 25,
+  "at": "2026-11-16T07:22:51",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000002",
+  "ticket_id": 2,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "MATCHING"
+  }
+ },
+ {
+  "id": 26,
+  "at": "2026-11-16T07:22:51",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000002",
+  "ticket_id": 2,
+  "details": {
+   "category": "MATCHING",
+   "code": "OVER_BILLING",
+   "message": "Line 8: invoiced 37941 but only 100 of 100 left to bill on PO line 1",
+   "stage": "MATCH"
+  }
+ },
+ {
+  "id": 27,
+  "at": "2026-11-16T07:22:51",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000002",
+  "ticket_id": 2,
+  "details": {
+   "category": "MATCHING",
+   "code": "OVER_BILLING",
+   "message": "Line 10: invoiced 387516 but only 100 of 100 left to bill on PO line 1",
+   "stage": "MATCH"
+  }
+ },
+ {
+  "id": 28,
+  "at": "2026-11-16T07:22:51",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000002",
+  "ticket_id": 2,
+  "details": {
+   "category": "MATCHING",
+   "code": "OVER_BILLING",
+   "message": "Line 3: invoiced 197419 but only 100 of 100 left to bill on PO line 1",
+   "stage": "MATCH"
+  }
+ },
+ {
+  "id": 29,
+  "at": "2026-11-16T07:23:35",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "2",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice AIS-88410 from Apex Industrial Supply Inc",
+   "from": "billing@apexindustrial.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 30,
+  "at": "2026-11-16T07:23:35",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000006",
+  "ticket_id": 6,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 3,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.97
+   }
+  }
+ },
+ {
+  "id": 31,
+  "at": "2026-11-16T07:23:35",
+  "actor": "system",
+  "action": "CATEGORY_FROM_HISTORY",
+  "object_type": "ticket",
+  "object_id": "AP-000006",
+  "ticket_id": 6,
+  "details": {
+   "extracted": "FREIGHT",
+   "history": "STANDARD"
+  }
+ },
+ {
+  "id": 32,
+  "at": "2026-11-16T07:23:35",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000006",
+  "ticket_id": 6,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 33,
+  "at": "2026-11-16T07:23:35",
+  "actor": "system",
+  "action": "MATCHED",
+  "object_type": "ticket",
+  "object_id": "AP-000006",
+  "ticket_id": 6,
+  "details": {
+   "match_type": "3-WAY",
+   "lines": 2
+  }
+ },
+ {
+  "id": 34,
+  "at": "2026-11-16T07:23:35",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000006",
+  "ticket_id": 6,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 35,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000006",
+  "ticket_id": 6,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 36,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000006",
+  "ticket_id": 6,
+  "details": {
+   "invoice_id": "500001",
+   "batch": "DLPM-US-ZIP-ZCL-20261116",
+   "entity": "ZIP"
+  }
+ },
+ {
+  "id": 37,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000006",
+  "ticket_id": 6,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 38,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "3",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice AIS-88415 from Apex Industrial Supply Inc",
+   "from": "billing@apexindustrial.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 39,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000007",
+  "ticket_id": 7,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 40,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000007",
+  "ticket_id": 7,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 41,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000007",
+  "ticket_id": 7,
+  "details": {
+   "category": "MATCHING",
+   "code": "PRICE_VARIANCE",
+   "message": "Line 1: price 3.60 vs PO 3.20 (12.5%, 200.00) exceeds tolerance",
+   "stage": "MATCH"
+  }
+ },
+ {
+  "id": 42,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000007",
+  "ticket_id": 7,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "MATCHING"
+  }
+ },
+ {
+  "id": 43,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000007",
+  "ticket_id": 7,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 44,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "4",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice PTC-55012 from Precision Tubing Components LLC",
+   "from": "ar@precisiontubing.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 45,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000008",
+  "ticket_id": 8,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 46,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000008",
+  "ticket_id": 8,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 47,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "RECEIPT_WAIT_STARTED",
+  "object_type": "ticket",
+  "object_id": "AP-000008",
+  "ticket_id": 8,
+  "details": {
+   "until": "2026-11-21T07:23:36.133728"
+  }
+ },
+ {
+  "id": 48,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000008",
+  "ticket_id": 8,
+  "details": {
+   "from": "NEW",
+   "to": "RECEIPT_WAIT"
+  }
+ },
+ {
+  "id": 49,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "5",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice PTC-55019 from Precision Tubing Components LLC",
+   "from": "ar@precisiontubing.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 50,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000009",
+  "ticket_id": 9,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 51,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000009",
+  "ticket_id": 9,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 52,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "RECEIPT_WAIT_STARTED",
+  "object_type": "ticket",
+  "object_id": "AP-000009",
+  "ticket_id": 9,
+  "details": {
+   "until": "2026-11-21T07:23:36.177203"
+  }
+ },
+ {
+  "id": 53,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000009",
+  "ticket_id": 9,
+  "details": {
+   "from": "NEW",
+   "to": "RECEIPT_WAIT"
+  }
+ },
+ {
+  "id": 54,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "6",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice AIS-88420 from Apex Industrial Supply Inc",
+   "from": "billing@apexindustrial.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 55,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000010",
+  "ticket_id": 10,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 56,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000010",
+  "ticket_id": 10,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 57,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000010",
+  "ticket_id": 10,
+  "details": {
+   "category": "MATCHING",
+   "code": "OVER_BILLING",
+   "message": "Line 1: invoiced 40 but only 20 of 50 left to bill on PO line 1",
+   "stage": "MATCH"
+  }
+ },
+ {
+  "id": 58,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000010",
+  "ticket_id": 10,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "MATCHING"
+  }
+ },
+ {
+  "id": 59,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000010",
+  "ticket_id": 10,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 60,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "7",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice AIS-88421 from Apex Industrial Supply Inc",
+   "from": "billing@apexindustrial.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 61,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000011",
+  "ticket_id": 11,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 62,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000011",
+  "ticket_id": 11,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 63,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000011",
+  "ticket_id": 11,
+  "details": {
+   "category": "MATCHING",
+   "code": "PO_CLOSED",
+   "message": "PO 210050 is CLOSED - invoice after PO closure",
+   "stage": "MATCH"
+  }
+ },
+ {
+  "id": 64,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000011",
+  "ticket_id": 11,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "MATCHING"
+  }
+ },
+ {
+  "id": 65,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000011",
+  "ticket_id": 11,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 66,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "8",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice MLS-2026-1107 from Meridian Lab Services Inc",
+   "from": "invoices@meridianlab.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 67,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000012",
+  "ticket_id": 12,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 68,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000012",
+  "ticket_id": 12,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 69,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "MATCHED",
+  "object_type": "ticket",
+  "object_id": "AP-000012",
+  "ticket_id": 12,
+  "details": {
+   "match_type": "2-WAY",
+   "lines": 1
+  }
+ },
+ {
+  "id": 70,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000012",
+  "ticket_id": 12,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 71,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000012",
+  "ticket_id": 12,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 72,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000012",
+  "ticket_id": 12,
+  "details": {
+   "invoice_id": "500002",
+   "batch": "DLPM-US-ZIP-ZCL-20261116",
+   "entity": "ZIP"
+  }
+ },
+ {
+  "id": 73,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000012",
+  "ticket_id": 12,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 74,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "9",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice PRP-30988 from Polymer Resin Partners Inc",
+   "from": "ar@polymerresin.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 75,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000013",
+  "ticket_id": 13,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 76,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000013",
+  "ticket_id": 13,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 77,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "MATCHED",
+  "object_type": "ticket",
+  "object_id": "AP-000013",
+  "ticket_id": 13,
+  "details": {
+   "match_type": "3-WAY",
+   "lines": 1
+  }
+ },
+ {
+  "id": 78,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000013",
+  "ticket_id": 13,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 79,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000013",
+  "ticket_id": 13,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 80,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000013",
+  "ticket_id": 13,
+  "details": {
+   "invoice_id": "500003",
+   "batch": "DLPM-US-ZIP-ZCL-20261116",
+   "entity": "ZIP"
+  }
+ },
+ {
+  "id": 81,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000013",
+  "ticket_id": 13,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 82,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "10",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice ART-7713 from Allied Resin Technologies Inc",
+   "from": "billing@alliedresin.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 83,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000014",
+  "ticket_id": 14,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 84,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000014",
+  "ticket_id": 14,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 85,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000014",
+  "ticket_id": 14,
+  "details": {
+   "category": "VENDOR_RULE",
+   "code": "PACKING_SLIP_MISSING",
+   "message": "Resin supplier - packing slip must accompany invoice",
+   "stage": "VENDOR"
+  }
+ },
+ {
+  "id": 86,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000014",
+  "ticket_id": 14,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "VENDOR_RULE"
+  }
+ },
+ {
+  "id": 87,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000014",
+  "ticket_id": 14,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 88,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "11",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice BMS-20419 from BioPolymer Medical Supplies Inc",
+   "from": "ar@biopolymermed.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 89,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000015",
+  "ticket_id": 15,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 2,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.97,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 90,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000015",
+  "ticket_id": 15,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 91,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "MATCHED",
+  "object_type": "ticket",
+  "object_id": "AP-000015",
+  "ticket_id": 15,
+  "details": {
+   "match_type": "3-WAY",
+   "lines": 1
+  }
+ },
+ {
+  "id": 92,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000015",
+  "ticket_id": 15,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 93,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000015",
+  "ticket_id": 15,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 94,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000015",
+  "ticket_id": 15,
+  "details": {
+   "invoice_id": "500004",
+   "batch": "DLPM-CATHX-20261116",
+   "entity": "CATHX"
+  }
+ },
+ {
+  "id": 95,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000015",
+  "ticket_id": 15,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 96,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "12",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice WMO-114470 from Wilscot Mobile Offices Inc",
+   "from": "billing@wilscot.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 97,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000016",
+  "ticket_id": 16,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 98,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000016",
+  "ticket_id": 16,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 99,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000016",
+  "ticket_id": 16,
+  "details": {
+   "category": "VENDOR_RULE",
+   "code": "SPECIAL_HANDLING",
+   "message": "Wilscot - verify rental period and unit IDs before posting",
+   "stage": "VENDOR"
+  }
+ },
+ {
+  "id": 100,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000016",
+  "ticket_id": 16,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "VENDOR_RULE"
+  }
+ },
+ {
+  "id": 101,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000016",
+  "ticket_id": 16,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 102,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "13",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice IES-664120 from Industrial Express Supply Co",
+   "from": "invoices@industrialexpress.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 103,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000017",
+  "ticket_id": 17,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 104,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000017",
+  "ticket_id": 17,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 105,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "MATCHED",
+  "object_type": "ticket",
+  "object_id": "AP-000017",
+  "ticket_id": 17,
+  "details": {
+   "match_type": "3-WAY",
+   "lines": 1
+  }
+ },
+ {
+  "id": 106,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000017",
+  "ticket_id": 17,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 107,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000017",
+  "ticket_id": 17,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 108,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000017",
+  "ticket_id": 17,
+  "details": {
+   "invoice_id": "500005",
+   "batch": "DLPM-US-ZIP-ZCL-20261116",
+   "entity": "ZIP"
+  }
+ },
+ {
+  "id": 109,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000017",
+  "ticket_id": 17,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 110,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "14",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice AIS-88430 from Apex Industrial Supply Inc",
+   "from": "billing@apexindustrial.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 111,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000018",
+  "ticket_id": 18,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 112,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000018",
+  "ticket_id": 18,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 113,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000018",
+  "ticket_id": 18,
+  "details": {
+   "category": "GL_MAPPING",
+   "code": "PO_GL_ENTITY",
+   "message": "PO line GL 40-1100-14100-0000 does not belong to entity 01, 20, 21, 30",
+   "stage": "MATCH"
+  }
+ },
+ {
+  "id": 114,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000018",
+  "ticket_id": 18,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "GL_MAPPING"
+  }
+ },
+ {
+  "id": 115,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000018",
+  "ticket_id": 18,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 116,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "15",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice AIS-88440 from Apex Industrial Supply Inc",
+   "from": "billing@apexindustrial.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 117,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000019",
+  "ticket_id": 19,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 118,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000019",
+  "ticket_id": 19,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 119,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "MATCHED",
+  "object_type": "ticket",
+  "object_id": "AP-000019",
+  "ticket_id": 19,
+  "details": {
+   "match_type": "3-WAY",
+   "lines": 1
+  }
+ },
+ {
+  "id": 120,
+  "at": "2026-11-16T07:23:36",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000019",
+  "ticket_id": 19,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 121,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000019",
+  "ticket_id": 19,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 122,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000019",
+  "ticket_id": 19,
+  "details": {
+   "invoice_id": "500006",
+   "batch": "DLPM-US-ZIP-ZCL-20261116",
+   "entity": "ZIP"
+  }
+ },
+ {
+  "id": 123,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000019",
+  "ticket_id": 19,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 124,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "16",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice AIS-88441 from Apex Industrial Supply Inc",
+   "from": "billing@apexindustrial.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 125,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000020",
+  "ticket_id": 20,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 126,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000020",
+  "ticket_id": 20,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 127,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "MATCHED",
+  "object_type": "ticket",
+  "object_id": "AP-000020",
+  "ticket_id": 20,
+  "details": {
+   "match_type": "3-WAY",
+   "lines": 1
+  }
+ },
+ {
+  "id": 128,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000020",
+  "ticket_id": 20,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 129,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000020",
+  "ticket_id": 20,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 130,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000020",
+  "ticket_id": 20,
+  "details": {
+   "invoice_id": "500007",
+   "batch": "DLPM-US-ZIP-ZCL-20261116",
+   "entity": "ZIP"
+  }
+ },
+ {
+  "id": 131,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000020",
+  "ticket_id": 20,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 132,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "17",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice AIS-88450 from Apex Industrial Supply Inc",
+   "from": "billing@apexindustrial.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 133,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000021",
+  "ticket_id": 21,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 134,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000021",
+  "ticket_id": 21,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 135,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "MATCHED",
+  "object_type": "ticket",
+  "object_id": "AP-000021",
+  "ticket_id": 21,
+  "details": {
+   "match_type": "3-WAY",
+   "lines": 1
+  }
+ },
+ {
+  "id": 136,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000021",
+  "ticket_id": 21,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 137,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000021",
+  "ticket_id": 21,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 138,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000021",
+  "ticket_id": 21,
+  "details": {
+   "invoice_id": "500008",
+   "batch": "DLPM-US-ZIP-ZCL-20261116",
+   "entity": "ZIP"
+  }
+ },
+ {
+  "id": 139,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000021",
+  "ticket_id": 21,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 140,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "18",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice AIS-88455 from Apex Industrial Supply Inc",
+   "from": "billing@apexindustrial.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 141,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000022",
+  "ticket_id": 22,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 2,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 142,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000022",
+  "ticket_id": 22,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 143,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "MATCHED",
+  "object_type": "ticket",
+  "object_id": "AP-000022",
+  "ticket_id": 22,
+  "details": {
+   "match_type": "3-WAY",
+   "lines": 2
+  }
+ },
+ {
+  "id": 144,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000022",
+  "ticket_id": 22,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 145,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000022",
+  "ticket_id": 22,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 146,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000022",
+  "ticket_id": 22,
+  "details": {
+   "invoice_id": "500009",
+   "batch": "DLPM-US-ZIP-ZCL-20261116",
+   "entity": "ZIP"
+  }
+ },
+ {
+  "id": 147,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000022",
+  "ticket_id": 22,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 148,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "19",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice AIS-88460 from Apex Industrial Supply Inc",
+   "from": "billing@apexindustrial.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 149,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000023",
+  "ticket_id": 23,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 150,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000023",
+  "ticket_id": 23,
+  "details": {
+   "from": "NEW",
+   "to": "VALIDATION_PENDING"
+  }
+ },
+ {
+  "id": 151,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000023",
+  "ticket_id": 23,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 152,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "20",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice AIS-88465 from Apex Industrial Supply Inc",
+   "from": "billing@apexindustrial.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 153,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000024",
+  "ticket_id": 24,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 2,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 154,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000024",
+  "ticket_id": 24,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 155,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000024",
+  "ticket_id": 24,
+  "details": {
+   "category": "MATCHING",
+   "code": "PO_LINE_NOT_FOUND",
+   "message": "Line 2 'Forklift battery 48V' not found on PO 210058 open lines",
+   "stage": "MATCH"
+  }
+ },
+ {
+  "id": 156,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000024",
+  "ticket_id": 24,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "MATCHING"
+  }
+ },
+ {
+  "id": 157,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000024",
+  "ticket_id": 24,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 158,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "21",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice PTC-55031 from Precision Tubing Components LLC",
+   "from": "ar@precisiontubing.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 159,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000025",
+  "ticket_id": 25,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 160,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000025",
+  "ticket_id": 25,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 161,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000025",
+  "ticket_id": 25,
+  "details": {
+   "category": "VENDOR",
+   "code": "REMIT_TO_MISMATCH",
+   "message": "Remit-to on invoice 'PO Box 55190, Miami FL 33155' differs from EBS site '88 Industrial Dr, Gastonia NC 28052' - verify bank/remit details",
+   "stage": "VENDOR"
+  }
+ },
+ {
+  "id": 162,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000025",
+  "ticket_id": 25,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "VENDOR"
+  }
+ },
+ {
+  "id": 163,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000025",
+  "ticket_id": 25,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 164,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "22",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice AIS-CM-1022 from Apex Industrial Supply Inc",
+   "from": "billing@apexindustrial.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 165,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000026",
+  "ticket_id": 26,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "CREDIT_MEMO",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.0,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.97,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 166,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000026",
+  "ticket_id": 26,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 167,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "MATCHED",
+  "object_type": "ticket",
+  "object_id": "AP-000026",
+  "ticket_id": 26,
+  "details": {
+   "match_type": "3-WAY",
+   "lines": 1
+  }
+ },
+ {
+  "id": 168,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000026",
+  "ticket_id": 26,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 169,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000026",
+  "ticket_id": 26,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 170,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000026",
+  "ticket_id": 26,
+  "details": {
+   "invoice_id": "500010",
+   "batch": "DLPM-US-ZIP-ZCL-20261116",
+   "entity": "ZIP"
+  }
+ },
+ {
+  "id": 171,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000026",
+  "ticket_id": 26,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 172,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "23",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice AIS-87990 from Apex Industrial Supply Inc",
+   "from": "billing@apexindustrial.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 173,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000027",
+  "ticket_id": 27,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 174,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000027",
+  "ticket_id": 27,
+  "details": {
+   "category": "DUPLICATE",
+   "code": "EXACT_DUPLICATE",
+   "message": "Exact duplicate of EBS invoice AIS-87990 (id 400101, PAID)",
+   "stage": "ENRICH"
+  }
+ },
+ {
+  "id": 175,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000027",
+  "ticket_id": 27,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "DUPLICATE"
+  }
+ },
+ {
+  "id": 176,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000027",
+  "ticket_id": 27,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 177,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "24",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice CEG-2026-11-4471 from Carolina Electric & Gas Co",
+   "from": "ebill@carolinaelectric.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 178,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000028",
+  "ticket_id": 28,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 0,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.97,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.97,
+    "service_location": 0.97,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 179,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000028",
+  "ticket_id": 28,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 180,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "AUTO_APPROVED",
+  "object_type": "ticket",
+  "object_id": "AP-000028",
+  "ticket_id": 28,
+  "details": {
+   "reason": "UTILITY below auto-approval threshold 5,000.00"
+  }
+ },
+ {
+  "id": 181,
+  "at": "2026-11-16T07:23:37",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000028",
+  "ticket_id": 28,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 182,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000028",
+  "ticket_id": 28,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 183,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000028",
+  "ticket_id": 28,
+  "details": {
+   "invoice_id": "500011",
+   "batch": "DLPM-US-ZIP-ZCL-20261116",
+   "entity": "ZIP"
+  }
+ },
+ {
+  "id": 184,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000028",
+  "ticket_id": 28,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 185,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "25",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice CEG-2026-11-4471 from Carolina Electric & Gas Co",
+   "from": "ebill@carolinaelectric.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 186,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000029",
+  "ticket_id": 29,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 0,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.97,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.97,
+    "service_location": 0.97,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 187,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000029",
+  "ticket_id": 29,
+  "details": {
+   "category": "DUPLICATE",
+   "code": "EXACT_DUPLICATE",
+   "message": "Exact duplicate of ticket AP-000028 (same vendor, invoice number and amount)",
+   "stage": "ENRICH"
+  }
+ },
+ {
+  "id": 188,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000029",
+  "ticket_id": 29,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "DUPLICATE"
+  }
+ },
+ {
+  "id": 189,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000029",
+  "ticket_id": 29,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 190,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "26",
+  "ticket_id": null,
+  "details": {
+   "subject": "Your utility bill is ready",
+   "from": "billing@orangeburgdpu.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice, bill"
+  }
+ },
+ {
+  "id": 191,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000030",
+  "ticket_id": 30,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 0,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.0,
+    "invoice_date": 0.97,
+    "due_date": 0.97,
+    "po_number": 0.0,
+    "payment_terms": 0.0,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.97,
+    "service_location": 0.97,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 192,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000030",
+  "ticket_id": 30,
+  "details": {
+   "category": "MISSING_DATA",
+   "code": "MISSING_INVOICE_NUMBER",
+   "message": "Invoice number is missing (UTILITY). Suggested number per Zeus convention: 88-1203-20261105",
+   "stage": "VALIDATION"
+  }
+ },
+ {
+  "id": 193,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000030",
+  "ticket_id": 30,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "MISSING_DATA"
+  }
+ },
+ {
+  "id": 194,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000030",
+  "ticket_id": 30,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 195,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "27",
+  "ticket_id": null,
+  "details": {
+   "subject": "FedEx invoices - week 44",
+   "from": "invoicing@fedex.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 196,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000031",
+  "ticket_id": 31,
+  "details": {
+   "from": "NEW",
+   "to": "SPLIT_REVIEW"
+  }
+ },
+ {
+  "id": 197,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000031",
+  "ticket_id": 31,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 198,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "SPLIT_PROPOSED",
+  "object_type": "ticket",
+  "object_id": "AP-000031",
+  "ticket_id": 31,
+  "details": {
+   "invoices": 3
+  }
+ },
+ {
+  "id": 199,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "28",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice UPS-0000A12B34-466 from UPS",
+   "from": "billing@ups.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 200,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000032",
+  "ticket_id": 32,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 201,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000032",
+  "ticket_id": 32,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 202,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "AUTO_APPROVED",
+  "object_type": "ticket",
+  "object_id": "AP-000032",
+  "ticket_id": 32,
+  "details": {
+   "reason": "FREIGHT below auto-approval threshold 2,500.00"
+  }
+ },
+ {
+  "id": 203,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000032",
+  "ticket_id": 32,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 204,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000032",
+  "ticket_id": 32,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 205,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000032",
+  "ticket_id": 32,
+  "details": {
+   "invoice_id": "500012",
+   "batch": "DLPM-US-ZIP-ZCL-20261116",
+   "entity": "ZCL"
+  }
+ },
+ {
+  "id": 206,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000032",
+  "ticket_id": 32,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 207,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "29",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice HP-2026-1104 from Hartwell & Pierce LLP",
+   "from": "accounts@hartwellpierce.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 208,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000033",
+  "ticket_id": 33,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 209,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000033",
+  "ticket_id": 33,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 210,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "APPROVAL_REQUESTED",
+  "object_type": "ticket",
+  "object_id": "AP-000033",
+  "ticket_id": 33,
+  "details": {
+   "approver": "mreyes",
+   "level": 1,
+   "round": 1
+  }
+ },
+ {
+  "id": 211,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000033",
+  "ticket_id": 33,
+  "details": {
+   "from": "NEW",
+   "to": "APPROVAL_PENDING"
+  }
+ },
+ {
+  "id": 212,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "30",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice HP-2026-1105 from Hartwell & Pierce LLP",
+   "from": "accounts@hartwellpierce.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 213,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000034",
+  "ticket_id": 34,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 214,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000034",
+  "ticket_id": 34,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 215,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "APPROVAL_REQUESTED",
+  "object_type": "ticket",
+  "object_id": "AP-000034",
+  "ticket_id": 34,
+  "details": {
+   "approver": "mreyes",
+   "level": 1,
+   "round": 1
+  }
+ },
+ {
+  "id": 216,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000034",
+  "ticket_id": 34,
+  "details": {
+   "from": "NEW",
+   "to": "APPROVAL_PENDING"
+  }
+ },
+ {
+  "id": 217,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "31",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice HP-CM-0311 from Hartwell & Pierce LLP",
+   "from": "accounts@hartwellpierce.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 218,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000035",
+  "ticket_id": 35,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "CREDIT_MEMO",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.97,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 219,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000035",
+  "ticket_id": 35,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 220,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "AUTO_APPROVED",
+  "object_type": "ticket",
+  "object_id": "AP-000035",
+  "ticket_id": 35,
+  "details": {
+   "reason": "Credit memo reduces the amount payable"
+  }
+ },
+ {
+  "id": 221,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000035",
+  "ticket_id": 35,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 222,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000035",
+  "ticket_id": 35,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 223,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000035",
+  "ticket_id": 35,
+  "details": {
+   "invoice_id": "500013",
+   "batch": "DLPM-US-ZIP-ZCL-20261116",
+   "entity": "ZIP"
+  }
+ },
+ {
+  "id": 224,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000035",
+  "ticket_id": 35,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 225,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "32",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice SAP-1206 from Summit Audit Partners LLP",
+   "from": "billing@summitaudit.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 226,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000036",
+  "ticket_id": 36,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 227,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000036",
+  "ticket_id": 36,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 228,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "APPROVAL_REQUESTED",
+  "object_type": "ticket",
+  "object_id": "AP-000036",
+  "ticket_id": 36,
+  "details": {
+   "approver": "mreyes",
+   "level": 1,
+   "round": 1
+  }
+ },
+ {
+  "id": 229,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000036",
+  "ticket_id": 36,
+  "details": {
+   "from": "NEW",
+   "to": "APPROVAL_PENDING"
+  }
+ },
+ {
+  "id": 230,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "33",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice SAP-1207 from Summit Audit Partners LLP",
+   "from": "billing@summitaudit.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 231,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000037",
+  "ticket_id": 37,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 232,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000037",
+  "ticket_id": 37,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 233,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000037",
+  "ticket_id": 37,
+  "details": {
+   "category": "DUPLICATE",
+   "code": "PROBABLE_DUPLICATE",
+   "message": "Same vendor and amount with a different invoice number (SAP-1180) on EBS invoice 400105 (PAID)",
+   "stage": "DUPLICATE"
+  }
+ },
+ {
+  "id": 234,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000037",
+  "ticket_id": 37,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "DUPLICATE"
+  }
+ },
+ {
+  "id": 235,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000037",
+  "ticket_id": 37,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 236,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "34",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice BPM-5521 from BrightPath Marketing Agency",
+   "from": "finance@brightpath.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 237,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000038",
+  "ticket_id": 38,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 238,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000038",
+  "ticket_id": 38,
+  "details": {
+   "category": "MISSING_DATA",
+   "code": "FUTURE_DATED",
+   "message": "Invoice is future-dated (2026-12-15)",
+   "stage": "VALIDATION"
+  }
+ },
+ {
+  "id": 239,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000038",
+  "ticket_id": 38,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "MISSING_DATA"
+  }
+ },
+ {
+  "id": 240,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000038",
+  "ticket_id": 38,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 241,
+  "at": "2026-11-16T07:23:38",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "35",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice BPM-5522 from BrightPath Marketing Agency",
+   "from": "finance@brightpath.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 242,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000039",
+  "ticket_id": 39,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 243,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000039",
+  "ticket_id": 39,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 244,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "APPROVAL_REQUESTED",
+  "object_type": "ticket",
+  "object_id": "AP-000039",
+  "ticket_id": 39,
+  "details": {
+   "approver": "mreyes",
+   "level": 1,
+   "round": 1
+  }
+ },
+ {
+  "id": 245,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000039",
+  "ticket_id": 39,
+  "details": {
+   "from": "NEW",
+   "to": "APPROVAL_PENDING"
+  }
+ },
+ {
+  "id": 246,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "36",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice OIP-2026-12 from Orangeburg Industrial Properties LLC",
+   "from": "leasing@oip.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 247,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000040",
+  "ticket_id": 40,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 248,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000040",
+  "ticket_id": 40,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 249,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "APPROVAL_REQUESTED",
+  "object_type": "ticket",
+  "object_id": "AP-000040",
+  "ticket_id": 40,
+  "details": {
+   "approver": "mreyes",
+   "level": 1,
+   "round": 1
+  }
+ },
+ {
+  "id": 250,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000040",
+  "ticket_id": 40,
+  "details": {
+   "from": "NEW",
+   "to": "APPROVAL_PENDING"
+  }
+ },
+ {
+  "id": 251,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "37",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice OIP-DEP-0042 from Orangeburg Industrial Properties LLC",
+   "from": "leasing@oip.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 252,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000041",
+  "ticket_id": 41,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 253,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000041",
+  "ticket_id": 41,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 254,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "APPROVAL_REQUESTED",
+  "object_type": "ticket",
+  "object_id": "AP-000041",
+  "ticket_id": 41,
+  "details": {
+   "approver": "mreyes",
+   "level": 1,
+   "round": 1
+  }
+ },
+ {
+  "id": 255,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000041",
+  "ticket_id": 41,
+  "details": {
+   "from": "NEW",
+   "to": "APPROVAL_PENDING"
+  }
+ },
+ {
+  "id": 256,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "38",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice KIG-P-77310 from Keystone Insurance Group",
+   "from": "billing@keystoneins.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 257,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000042",
+  "ticket_id": 42,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 258,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000042",
+  "ticket_id": 42,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 259,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "APPROVAL_REQUESTED",
+  "object_type": "ticket",
+  "object_id": "AP-000042",
+  "ticket_id": 42,
+  "details": {
+   "approver": "mreyes",
+   "level": 1,
+   "round": 1
+  }
+ },
+ {
+  "id": 260,
+  "at": "2026-11-16T07:23:39",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000042",
+  "ticket_id": 42,
+  "details": {
+   "from": "NEW",
+   "to": "APPROVAL_PENDING"
+  }
+ },
+ {
+  "id": 261,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "39",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice PFC-1188 - corporate membership",
+   "from": "accounts@peakfitness.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 262,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000043",
+  "ticket_id": 43,
+  "details": {
+   "source": "excel",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.85,
+    "invoice_number": 0.9,
+    "invoice_date": 0.9,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.9,
+    "currency": 0.9,
+    "remit_to": 0.0,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.9,
+    "original_invoice": 0.0,
+    "amount": 0.9,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 263,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000043",
+  "ticket_id": 43,
+  "details": {
+   "from": "NEW",
+   "to": "VALIDATION_PENDING"
+  }
+ },
+ {
+  "id": 264,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000043",
+  "ticket_id": 43,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 265,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "40",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice DHEC-AQ-26-3301 from SC Department of Health and Environmental Control",
+   "from": "permits@scdhec.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 266,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000044",
+  "ticket_id": 44,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 267,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000044",
+  "ticket_id": 44,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 268,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "APPROVAL_REQUESTED",
+  "object_type": "ticket",
+  "object_id": "AP-000044",
+  "ticket_id": 44,
+  "details": {
+   "approver": "mreyes",
+   "level": 1,
+   "round": 1
+  }
+ },
+ {
+  "id": 269,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000044",
+  "ticket_id": 44,
+  "details": {
+   "from": "NEW",
+   "to": "APPROVAL_PENDING"
+  }
+ },
+ {
+  "id": 270,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "41",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice ZIPIL-IC-2026-031 from Zeus Industrial Products Ireland Limited",
+   "from": "finance@zeus-ireland.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 271,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000045",
+  "ticket_id": 45,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 272,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000045",
+  "ticket_id": 45,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 273,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "APPROVAL_REQUESTED",
+  "object_type": "ticket",
+  "object_id": "AP-000045",
+  "ticket_id": 45,
+  "details": {
+   "approver": "mreyes",
+   "level": 1,
+   "round": 1
+  }
+ },
+ {
+  "id": 274,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000045",
+  "ticket_id": 45,
+  "details": {
+   "from": "NEW",
+   "to": "APPROVAL_PENDING"
+  }
+ },
+ {
+  "id": 275,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "42",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice NT-2026-04471 from NovaTech Instruments GmbH",
+   "from": "rechnung@novatech.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 276,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000046",
+  "ticket_id": 46,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.97,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 277,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000046",
+  "ticket_id": 46,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 278,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "APPROVAL_REQUESTED",
+  "object_type": "ticket",
+  "object_id": "AP-000046",
+  "ticket_id": 46,
+  "details": {
+   "approver": "mreyes",
+   "level": 1,
+   "round": 1
+  }
+ },
+ {
+  "id": 279,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000046",
+  "ticket_id": 46,
+  "details": {
+   "from": "NEW",
+   "to": "APPROVAL_PENDING"
+  }
+ },
+ {
+  "id": 280,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "43",
+  "ticket_id": null,
+  "details": {
+   "subject": "Payment request form - board fee",
+   "from": "corpsec@zeusinc.com",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice, payment request"
+  }
+ },
+ {
+  "id": 281,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000047",
+  "ticket_id": 47,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.0,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 282,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000047",
+  "ticket_id": 47,
+  "details": {
+   "from": "NEW",
+   "to": "VALIDATION_PENDING"
+  }
+ },
+ {
+  "id": 283,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000047",
+  "ticket_id": 47,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 284,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "44",
+  "ticket_id": null,
+  "details": {
+   "subject": "Payment request - wellness reimbursement",
+   "from": "dortiz@zeusinc.com",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice, payment request"
+  }
+ },
+ {
+  "id": 285,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000048",
+  "ticket_id": 48,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.0,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 286,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000048",
+  "ticket_id": 48,
+  "details": {
+   "from": "NEW",
+   "to": "VALIDATION_PENDING"
+  }
+ },
+ {
+  "id": 287,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000048",
+  "ticket_id": 48,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 288,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "45",
+  "ticket_id": null,
+  "details": {
+   "subject": "Check request - sponsorship",
+   "from": "facilities@zeusinc.com",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice, check request"
+  }
+ },
+ {
+  "id": 289,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000049",
+  "ticket_id": 49,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.0,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 290,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000049",
+  "ticket_id": 49,
+  "details": {
+   "from": "NEW",
+   "to": "VALIDATION_PENDING"
+  }
+ },
+ {
+  "id": 291,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000049",
+  "ticket_id": 49,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 292,
+  "at": "2026-11-16T07:23:41",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "46",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice BRC-1009 from Blue Ridge Calibration Services",
+   "from": "billing@blueridgecal.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 293,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000050",
+  "ticket_id": 50,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 294,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000050",
+  "ticket_id": 50,
+  "details": {
+   "from": "NEW",
+   "to": "VALIDATION_PENDING"
+  }
+ },
+ {
+  "id": 295,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000050",
+  "ticket_id": 50,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 296,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "47",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice ODP-33190 from Old Dominion Packaging Corp",
+   "from": "ar@olddominionpack.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 297,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000051",
+  "ticket_id": 51,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 298,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000051",
+  "ticket_id": 51,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 299,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000051",
+  "ticket_id": 51,
+  "details": {
+   "category": "VENDOR",
+   "code": "VENDOR_INACTIVE",
+   "message": "Vendor Old Dominion Packaging Corp is inactive in EBS",
+   "stage": "VENDOR"
+  }
+ },
+ {
+  "id": 300,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000051",
+  "ticket_id": 51,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "VENDOR"
+  }
+ },
+ {
+  "id": 301,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000051",
+  "ticket_id": 51,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 302,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "48",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice GST-4410 from Granite State Tooling Inc",
+   "from": "ar@granitetooling.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 303,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000052",
+  "ticket_id": 52,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 304,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000052",
+  "ticket_id": 52,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 305,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000052",
+  "ticket_id": 52,
+  "details": {
+   "category": "VENDOR",
+   "code": "VENDOR_PENDING",
+   "message": "Vendor Granite State Tooling Inc creation is pending approval in EBS",
+   "stage": "VENDOR"
+  }
+ },
+ {
+  "id": 306,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000052",
+  "ticket_id": 52,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "VENDOR"
+  }
+ },
+ {
+  "id": 307,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000052",
+  "ticket_id": 52,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 308,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "49",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice IES-664188 from Industrial Express Supply Co",
+   "from": "invoices@industrialexpress.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 309,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000053",
+  "ticket_id": 53,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 310,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000053",
+  "ticket_id": 53,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 311,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "APPROVAL_REQUESTED",
+  "object_type": "ticket",
+  "object_id": "AP-000053",
+  "ticket_id": 53,
+  "details": {
+   "approver": "mreyes",
+   "level": 1,
+   "round": 1
+  }
+ },
+ {
+  "id": 312,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000053",
+  "ticket_id": 53,
+  "details": {
+   "from": "NEW",
+   "to": "APPROVAL_PENDING"
+  }
+ },
+ {
+  "id": 313,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "50",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice BPM-5530 from BrightPath Marketing Agency",
+   "from": "finance@brightpath.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 314,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000054",
+  "ticket_id": 54,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 0,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.6,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.0,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 315,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000054",
+  "ticket_id": 54,
+  "details": {
+   "category": "MISSING_DATA",
+   "code": "MISSING_AMOUNT",
+   "message": "Invoice amount could not be found",
+   "stage": "VALIDATION"
+  }
+ },
+ {
+  "id": 316,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000054",
+  "ticket_id": 54,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "MISSING_DATA"
+  }
+ },
+ {
+  "id": 317,
+  "at": "2026-11-16T07:23:42",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000054",
+  "ticket_id": 54,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 318,
+  "at": "2026-11-16T07:23:49",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "51",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice OIP-2026-11B (scanned)",
+   "from": "leasing@oip.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 319,
+  "at": "2026-11-16T07:23:49",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000055",
+  "ticket_id": 55,
+  "details": {
+   "source": "image",
+   "doc_type": "INVOICE",
+   "lines": 0,
+   "fields": {
+    "vendor_name": 0.824,
+    "invoice_number": 0.869,
+    "invoice_date": 0.869,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.869,
+    "currency": 0.762,
+    "remit_to": 0.869,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.869,
+    "original_invoice": 0.0,
+    "amount": 0.869,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 320,
+  "at": "2026-11-16T07:23:49",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000055",
+  "ticket_id": 55,
+  "details": {
+   "from": "NEW",
+   "to": "VALIDATION_PENDING"
+  }
+ },
+ {
+  "id": 321,
+  "at": "2026-11-16T07:23:49",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000055",
+  "ticket_id": 55,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 322,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "52",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice for towels service",
+   "from": "frontdesk@peakfitness.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 323,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000056",
+  "ticket_id": 56,
+  "details": {
+   "source": "handwritten",
+   "doc_type": "INVOICE",
+   "lines": 0,
+   "fields": {
+    "vendor_name": 0.791,
+    "invoice_number": 0.834,
+    "invoice_date": 0.645,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.0,
+    "currency": 0.516,
+    "remit_to": 0.0,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.834,
+    "original_invoice": 0.0,
+    "amount": 0.834,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 324,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000056",
+  "ticket_id": 56,
+  "details": {
+   "from": "NEW",
+   "to": "VALIDATION_PENDING"
+  }
+ },
+ {
+  "id": 325,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000056",
+  "ticket_id": 56,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 326,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "53",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice AIS-88470",
+   "from": "ar@apexindustrial.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 327,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000057",
+  "ticket_id": 57,
+  "details": {
+   "category": "INTAKE",
+   "code": "CORRUPT_ATTACHMENT",
+   "message": "Attachment AIS-88470.pdf cannot be read: Corrupt PDF: PdfStreamError",
+   "stage": "INTAKE"
+  }
+ },
+ {
+  "id": 328,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000057",
+  "ticket_id": 57,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "INTAKE"
+  }
+ },
+ {
+  "id": 329,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000057",
+  "ticket_id": 57,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 330,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "54",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice SAP-1210 attached",
+   "from": "billing@summitaudit.example",
+   "intent": "INVOICE",
+   "confidence": 0.8,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 331,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000058",
+  "ticket_id": 58,
+  "details": {
+   "category": "INTAKE",
+   "code": "NO_ATTACHMENT",
+   "message": "Email classified as invoice but has no invoice attachment",
+   "stage": "INTAKE"
+  }
+ },
+ {
+  "id": 332,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000058",
+  "ticket_id": 58,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "INTAKE"
+  }
+ },
+ {
+  "id": 333,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000058",
+  "ticket_id": 58,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 334,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "55",
+  "ticket_id": null,
+  "details": {
+   "subject": "UPS invoices 466/467",
+   "from": "billing@ups.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 335,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000059",
+  "ticket_id": 59,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 336,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000059",
+  "ticket_id": 59,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 337,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "AUTO_APPROVED",
+  "object_type": "ticket",
+  "object_id": "AP-000059",
+  "ticket_id": 59,
+  "details": {
+   "reason": "FREIGHT below auto-approval threshold 2,500.00"
+  }
+ },
+ {
+  "id": 338,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000059",
+  "ticket_id": 59,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 339,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000059",
+  "ticket_id": 59,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 340,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000059",
+  "ticket_id": 59,
+  "details": {
+   "invoice_id": "500014",
+   "batch": "DLPM-US-ZIP-ZCL-20261116",
+   "entity": "ZIP"
+  }
+ },
+ {
+  "id": 341,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000059",
+  "ticket_id": 59,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 342,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000060",
+  "ticket_id": 60,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 343,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000060",
+  "ticket_id": 60,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 344,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "AUTO_APPROVED",
+  "object_type": "ticket",
+  "object_id": "AP-000060",
+  "ticket_id": 60,
+  "details": {
+   "reason": "FREIGHT below auto-approval threshold 2,500.00"
+  }
+ },
+ {
+  "id": 345,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000060",
+  "ticket_id": 60,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 346,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000060",
+  "ticket_id": 60,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 347,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000060",
+  "ticket_id": 60,
+  "details": {
+   "invoice_id": "500015",
+   "batch": "DLPM-US-ZIP-ZCL-20261116",
+   "entity": "ZIP"
+  }
+ },
+ {
+  "id": 348,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000060",
+  "ticket_id": 60,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 349,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "56",
+  "ticket_id": null,
+  "details": {
+   "subject": "SupplierLink: new invoice MLS-2026-1131 submitted",
+   "from": "noreply@supplierlink-portal.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 350,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000061",
+  "ticket_id": 61,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 351,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000061",
+  "ticket_id": 61,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 352,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000061",
+  "ticket_id": 61,
+  "details": {
+   "from": "NEW",
+   "to": "CODING_REVIEW"
+  }
+ },
+ {
+  "id": 353,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000061",
+  "ticket_id": 61,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 354,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "57",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice UPS-DM-2201 from UPS",
+   "from": "billing@ups.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 355,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000062",
+  "ticket_id": 62,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "DEBIT_MEMO",
+   "lines": 1,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.0,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.0,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 356,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000062",
+  "ticket_id": 62,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 357,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "AUTO_APPROVED",
+  "object_type": "ticket",
+  "object_id": "AP-000062",
+  "ticket_id": 62,
+  "details": {
+   "reason": "FREIGHT below auto-approval threshold 2,500.00"
+  }
+ },
+ {
+  "id": 358,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000062",
+  "ticket_id": 62,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 359,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000062",
+  "ticket_id": 62,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 360,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000062",
+  "ticket_id": 62,
+  "details": {
+   "invoice_id": "500016",
+   "batch": "DLPM-US-ZIP-ZCL-20261116",
+   "entity": "ZIP"
+  }
+ },
+ {
+  "id": 361,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000062",
+  "ticket_id": 62,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 362,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "58",
+  "ticket_id": null,
+  "details": {
+   "subject": "Payment status of invoice AIS-88123",
+   "from": "ar@apexindustrial.example",
+   "intent": "VENDOR_QUERY",
+   "confidence": 0.85,
+   "reason": "keywords: status of, when will, past due, payment status"
+  }
+ },
+ {
+  "id": 363,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "EM-000063",
+  "ticket_id": 63,
+  "details": {
+   "from": "NEW",
+   "to": "TRACKED"
+  }
+ },
+ {
+  "id": 364,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "EM-000063",
+  "ticket_id": 63,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 365,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "59",
+  "ticket_id": null,
+  "details": {
+   "subject": "Statement of account - October 2026",
+   "from": "ar@precisiontubing.example",
+   "intent": "VENDOR_RECONCILIATION",
+   "confidence": 0.9,
+   "reason": "keywords: statement of account, reconciliation, open items"
+  }
+ },
+ {
+  "id": 366,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "EM-000064",
+  "ticket_id": 64,
+  "details": {
+   "from": "NEW",
+   "to": "TRACKED"
+  }
+ },
+ {
+  "id": 367,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "EM-000064",
+  "ticket_id": 64,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 368,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "60",
+  "ticket_id": null,
+  "details": {
+   "subject": "New vendor setup - W-9 attached",
+   "from": "onboarding@newsupplier.example",
+   "intent": "VENDOR_MASTER_REQUEST",
+   "confidence": 0.9,
+   "reason": "keywords: w-9, new vendor, vendor setup, bank details"
+  }
+ },
+ {
+  "id": 369,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "EM-000065",
+  "ticket_id": 65,
+  "details": {
+   "from": "NEW",
+   "to": "TRACKED"
+  }
+ },
+ {
+  "id": 370,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "EM-000065",
+  "ticket_id": 65,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 371,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "61",
+  "ticket_id": null,
+  "details": {
+   "subject": "Industry Weekly - November edition",
+   "from": "news@industryweekly.example",
+   "intent": "UNASSIGNED",
+   "confidence": 0.5,
+   "reason": "no rule matched"
+  }
+ },
+ {
+  "id": 372,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "EM-000066",
+  "ticket_id": 66,
+  "details": {
+   "from": "NEW",
+   "to": "TRACKED"
+  }
+ },
+ {
+  "id": 373,
+  "at": "2026-11-16T07:23:54",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "EM-000066",
+  "ticket_id": 66,
+  "details": {
+   "to": "psharma",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 374,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "EMAIL_CAPTURED",
+  "object_type": "email",
+  "object_id": "62",
+  "ticket_id": null,
+  "details": {
+   "subject": "Invoice attached",
+   "from": "billing@vendor.example",
+   "intent": "INVOICE",
+   "confidence": 0.95,
+   "reason": "keywords: invoice"
+  }
+ },
+ {
+  "id": 375,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000067",
+  "ticket_id": 67,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 3,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.97,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.97,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.97,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 376,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000067",
+  "ticket_id": 67,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 377,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "MATCHED",
+  "object_type": "ticket",
+  "object_id": "AP-000067",
+  "ticket_id": 67,
+  "details": {
+   "match_type": "3-WAY",
+   "lines": 3
+  }
+ },
+ {
+  "id": 378,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000067",
+  "ticket_id": 67,
+  "details": {
+   "from": "NEW",
+   "to": "READY_TO_POST"
+  }
+ },
+ {
+  "id": 379,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000067",
+  "ticket_id": 67,
+  "details": {
+   "from": "READY_TO_POST",
+   "to": "POSTING"
+  }
+ },
+ {
+  "id": 380,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "POSTED",
+  "object_type": "ticket",
+  "object_id": "AP-000067",
+  "ticket_id": 67,
+  "details": {
+   "invoice_id": "500028",
+   "batch": "AP-US-ZIP-ZCL-20261204",
+   "entity": "ZIP"
+  }
+ },
+ {
+  "id": 381,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000067",
+  "ticket_id": 67,
+  "details": {
+   "from": "POSTING",
+   "to": "CLOSED"
+  }
+ },
+ {
+  "id": 382,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000068",
+  "ticket_id": 68,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 3,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.95,
+    "tax_amount": 0.0,
+    "freight_amount": 0.97
+   }
+  }
+ },
+ {
+  "id": 383,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "CATEGORY_FROM_HISTORY",
+  "object_type": "ticket",
+  "object_id": "AP-000068",
+  "ticket_id": 68,
+  "details": {
+   "extracted": "FREIGHT",
+   "history": "STANDARD"
+  }
+ },
+ {
+  "id": 384,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000068",
+  "ticket_id": 68,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 385,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "EXCEPTION_RAISED",
+  "object_type": "ticket",
+  "object_id": "AP-000068",
+  "ticket_id": 68,
+  "details": {
+   "category": "MATCHING",
+   "code": "PRICE_VARIANCE",
+   "message": "Line 1: price 4.98 vs PO 4.60 (8.3%, 380.00) exceeds tolerance",
+   "stage": "MATCH"
+  }
+ },
+ {
+  "id": 386,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000068",
+  "ticket_id": 68,
+  "details": {
+   "from": "NEW",
+   "to": "EXCEPTION",
+   "category": "MATCHING"
+  }
+ },
+ {
+  "id": 387,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000068",
+  "ticket_id": 68,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 388,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000069",
+  "ticket_id": 69,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 2,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.97,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 389,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000069",
+  "ticket_id": 69,
+  "details": {
+   "from": "NEW",
+   "to": "VALIDATION_PENDING"
+  }
+ },
+ {
+  "id": 390,
+  "at": "2026-12-04T12:14:56",
+  "actor": "system",
+  "action": "ASSIGNED",
+  "object_type": "ticket",
+  "object_id": "AP-000069",
+  "ticket_id": 69,
+  "details": {
+   "to": "jsmith",
+   "rule": "round_robin"
+  }
+ },
+ {
+  "id": 391,
+  "at": "2026-12-04T12:14:57",
+  "actor": "system",
+  "action": "EXTRACTED",
+  "object_type": "ticket",
+  "object_id": "AP-000070",
+  "ticket_id": 70,
+  "details": {
+   "source": "pdf_native",
+   "doc_type": "INVOICE",
+   "lines": 2,
+   "fields": {
+    "vendor_name": 0.92,
+    "invoice_number": 0.97,
+    "invoice_date": 0.97,
+    "due_date": 0.0,
+    "po_number": 0.97,
+    "payment_terms": 0.97,
+    "currency": 0.85,
+    "remit_to": 0.97,
+    "account_number": 0.0,
+    "service_location": 0.0,
+    "bill_to": 0.0,
+    "original_invoice": 0.0,
+    "amount": 0.97,
+    "tax_amount": 0.97,
+    "freight_amount": 0.0
+   }
+  }
+ },
+ {
+  "id": 392,
+  "at": "2026-12-04T12:14:57",
+  "actor": "system",
+  "action": "AUTO_VALIDATED",
+  "object_type": "ticket",
+  "object_id": "AP-000070",
+  "ticket_id": 70,
+  "details": {
+   "rule": "P1 confidence + EBS match"
+  }
+ },
+ {
+  "id": 393,
+  "at": "2026-12-04T12:14:57",
+  "actor": "system",
+  "action": "RECEIPT_WAIT_STARTED",
+  "object_type": "ticket",
+  "object_id": "AP-000070",
+  "ticket_id": 70,
+  "details": {
+   "until": "2026-12-09T12:14:57.031653"
+  }
+ },
+ {
+  "id": 394,
+  "at": "2026-12-04T12:14:57",
+  "actor": "system",
+  "action": "STATUS",
+  "object_type": "ticket",
+  "object_id": "AP-000070",
+  "ticket_id": 70,
+  "details": {
+   "from": "NEW",
+   "to": "RECEIPT_WAIT"
+  }
+ }
+]
