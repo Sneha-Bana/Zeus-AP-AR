@@ -4,7 +4,7 @@ import Sidebar from "./components/layout/Sidebar";
 import Topbar from "./components/layout/Topbar";
 import { useToast } from "./hooks/useToast";
 import { api } from "./lib/api";
-import { getUser, setUser } from "./lib/session";
+import { clearUser, getSidebarCollapsed, getUser, setSidebarCollapsed, setUser } from "./lib/session";
 import meta from "./mock/data/meta.json";
 import Admin from "./pages/Admin";
 import Approvals from "./pages/Approvals";
@@ -22,10 +22,12 @@ export default function App() {
   const [counts, setCounts] = useState({});
   const [clock, setClock] = useState(null);
   const [menuOpen, setMenuOpen] = useState(false);
-  const { tick } = useToast();
+  const [collapsed, setCollapsed] = useState(getSidebarCollapsed);
+  const { tick, show } = useToast();
   const nav = useNavigate();
 
   useEffect(() => { api.get("/users").then(setUsers); }, [tick]);
+  useEffect(() => { setSidebarCollapsed(collapsed); }, [collapsed]);
   useEffect(() => {
     Promise.all([
       api.get("/tickets?open_only=true&kind=INVOICE"),
@@ -46,13 +48,26 @@ export default function App() {
   const user = users.find((u) => u.username === me);
   const roles = user?.roles ?? [];
   const change = (u) => { setUser(u); setMe(u); nav("/"); };
+  const logout = () => { setMe(clearUser()); nav("/"); show("You have been logged out"); };
+  const toggleCollapse = () => setCollapsed((c) => !c);
 
   return (
-    <div className={`app${menuOpen ? " nav-open" : ""}`}>
-      <Sidebar counts={counts} roles={roles} onNavigate={() => setMenuOpen(false)} />
+    <div className={`app${menuOpen ? " nav-open" : ""}${collapsed ? " side-collapsed" : ""}`}>
+      <Sidebar
+        counts={counts}
+        roles={roles}
+        user={user}
+        users={users}
+        me={me}
+        collapsed={collapsed}
+        onToggleCollapse={toggleCollapse}
+        onNavigate={() => setMenuOpen(false)}
+        onChangeUser={(u) => { setMenuOpen(false); change(u); }}
+        onLogout={() => { setMenuOpen(false); logout(); }}
+      />
       <div className="nav-scrim" onClick={() => setMenuOpen(false)} aria-hidden="true" />
       <div className="main">
-        <Topbar users={users} me={me} clock={clock} mailbox={meta.mailbox} onChangeUser={change} onToggleMenu={() => setMenuOpen((o) => !o)} />
+        <Topbar clock={clock} mailbox={meta.mailbox} onToggleMenu={() => setMenuOpen((o) => !o)} />
         <div className="content" key={me}>
           <Routes>
             <Route path="/" element={<Dashboard />} />
