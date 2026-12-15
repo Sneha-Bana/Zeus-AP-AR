@@ -1,0 +1,98 @@
+/* Sign-in and password-reset screens. Built only from the existing design tokens in styles.css (same font,
+   colours, sidebar gradient, logo mark, buttons and fields); nothing here affects the signed-in app. */
+
+.auth { min-height: 100vh; display: grid; grid-template-columns: minmax(320px, 440px) 1fr; background: var(--bg); }
+
+/* Brand panel: same gradient and logo mark as the sidebar */
+.auth-brand {
+  background: linear-gradient(180deg, var(--brand) 0%, #0b2f49 100%); color: #d6e3ee;
+  padding: 32px 36px; display: flex; flex-direction: column; gap: 40px; position: sticky; top: 0; height: 100vh;
+}
+.auth-brand .logo { display: flex; align-items: center; gap: 12px; color: #fff; }
+.auth-brand .logo .mark { flex: none; width: 40px; height: 40px; border-radius: 10px; background: linear-gradient(135deg, #14b8a6, var(--accent)); display: grid; place-items: center; font-weight: 800; box-shadow: 0 4px 12px rgba(13,143,127,.35); }
+.auth-brand .logo b { display: block; font-size: 15px; }
+.auth-brand .logo small { display: block; color: #9fb6c9; font-size: 11.5px; }
+.auth-pitch { margin-top: auto; margin-bottom: auto; }
+.auth-pitch h2 { color: #fff; font-size: 24px; line-height: 1.25; font-weight: 650; margin: 0 0 20px; max-width: 320px; }
+.auth-pitch ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.auth-pitch li { display: flex; gap: 10px; align-items: flex-start; color: #c9d8e5; font-size: 13.5px; line-height: 1.4; }
+.auth-pitch li svg { flex: none; color: #5eead4; font-size: 17px; margin-top: 1px; }
+.auth-foot { color: #7f9bb2; font-size: 11.5px; }
+
+/* Form panel */
+.auth-main { display: grid; place-items: center; padding: 40px 24px; }
+.auth-card { width: 100%; max-width: 420px; padding: 28px; }
+.auth-head { margin-bottom: 18px; }
+.auth-head h1 { font-size: 22px; }
+.auth-head p { margin: 6px 0 0; color: var(--ink-2); line-height: 1.45; }
+.auth-back { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 550; margin-bottom: 14px; }
+
+.auth-form { display: grid; gap: 14px; }
+.auth-form .fld { gap: 6px; font-size: 12.5px; font-weight: 550; }
+.auth-form .fld > input, .pw-wrap { width: 100%; }
+.auth-form input:not([type="checkbox"]) { padding: 9px 11px; font-size: 14px; font-weight: 400; }
+.fld-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.fld-link { font-weight: 550; font-size: 12.5px; }
+.fld-err { color: var(--bad); font-size: 12px; font-weight: 500; }
+.fld-hint { color: var(--ink-3); font-size: 12px; font-weight: 400; }
+.warn-text { color: var(--warn); }
+input.invalid, .pw-wrap.invalid input { border-color: var(--bad); }
+input.invalid:focus, .pw-wrap.invalid input:focus { outline-color: #f3c3bc; }
+
+.pw-wrap { position: relative; }
+.pw-wrap input { width: 100%; padding-right: 40px !important; }
+.pw-toggle { position: absolute; top: 50%; right: 4px; transform: translateY(-50%); display: grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: 6px; background: transparent; color: var(--ink-3); cursor: pointer; font-size: 17px; }
+.pw-toggle:hover { color: var(--ink); background: var(--muted-soft); }
+.pw-toggle:focus-visible { outline: 2px solid #bcd6ef; }
+
+.check { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; color: var(--ink); cursor: pointer; line-height: 1.35; }
+.check input { margin: 2px 0 0; width: 15px; height: 15px; accent-color: var(--brand-2); }
+
+.auth-submit { width: 100%; justify-content: center; padding: 10px 14px; font-size: 14px; }
+.auth-submit svg { font-size: 16px; }
+.spin { animation: auth-spin .8s linear infinite; }
+@keyframes auth-spin { to { transform: rotate(360deg); } }
+
+.okbox { background: var(--accent-soft); color: #0b6e62; padding: 8px 12px; border-radius: 6px; margin-bottom: 12px; }
+.auth-card .err { margin-bottom: 14px; }
+.demo-code { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 14px; }
+.demo-code code { font-size: 15px; font-weight: 700; letter-spacing: .12em; background: #fff; padding: 1px 8px; border-radius: 4px; }
+.auth-alt { margin-top: 14px; color: var(--ink-2); }
+.linkish { border: 0; background: none; padding: 0; font: inherit; color: var(--brand-2); cursor: pointer; }
+.linkish:hover { text-decoration: underline; }
+.linkish:disabled { opacity: .5; cursor: not-allowed; }
+
+/* Demo credentials */
+.demo-creds { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line-2); display: grid; gap: 10px; }
+.demo-head { display: flex; gap: 8px; align-items: center; font-size: 12.5px; color: var(--ink-2); }
+.demo-head svg { color: var(--info); font-size: 16px; flex: none; }
+.demo-head code { background: var(--muted-soft); padding: 1px 6px; border-radius: 4px; color: var(--ink); }
+.demo-list { display: grid; gap: 4px; }
+.demo-opt { display: grid; grid-template-columns: 74px 1fr auto; gap: 10px; align-items: center; width: 100%; padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); font: inherit; font-size: 13px; color: var(--ink); text-align: left; cursor: pointer; transition: background .15s, border-color .15s; }
+.demo-opt:hover { background: #f7fafd; border-color: #c8d1db; }
+.demo-opt:focus-visible { outline: 2px solid #bcd6ef; border-color: var(--brand-2); }
+.demo-opt .mono { color: var(--brand-2); font-size: 12px; }
+.demo-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.demo-opt .role-chip { margin: 0; }
+.demo-creds > small { font-size: 11.5px; line-height: 1.4; }
+
+/* Tablet: narrower brand panel */
+@media (max-width: 1024px) {
+  .auth { grid-template-columns: 340px 1fr; }
+  .auth-brand { padding: 28px; }
+  .auth-pitch h2 { font-size: 21px; }
+}
+
+/* Mobile: brand panel becomes a compact header above the form */
+@media (max-width: 760px) {
+  .auth { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .auth-brand { position: static; height: auto; padding: 18px 20px; gap: 0; }
+  .auth-pitch, .auth-foot { display: none; }
+  .auth-main { place-items: start center; padding: 20px 14px 32px; }
+  .auth-card { padding: 22px 18px; }
+}
+
+@media (max-width: 420px) {
+  .demo-opt { grid-template-columns: 1fr auto; }
+  .demo-opt .demo-name { display: none; }
+}

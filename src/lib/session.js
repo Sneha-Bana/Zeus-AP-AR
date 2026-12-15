@@ -1,4 +1,5 @@
-// Signed-in user (the top-bar switcher stands in for SSO). Same storage key as the original app.
+// User the mock data API acts as. Sign-in is handled by src/auth/authService.js, which keeps this in
+// step with the session (login, logout, refresh and the "Switch user" SSO stand-in). Same storage key as the original app.
 const KEY = "dlpm.user";
 
 function read() {
@@ -16,7 +17,8 @@ export function setUser(u) {
   try { window.localStorage.setItem(KEY, u); } catch { /* storage unavailable */ }
 }
 
-// Sign out: forget the stored user. There is no real auth yet, so the app falls back to the default user.
+// Sign out: forget the stored user. The app is behind the sign-in page while signed out, so the default is
+// never used to load data.
 export function clearUser() {
   currentUser = "psharma";
   try { window.localStorage.removeItem(KEY); } catch { /* storage unavailable */ }

@@ -1,24 +1,44 @@
 import { useEffect, useState } from "react";
 import { Route, Routes, useNavigate } from "react-router-dom";
+import AuthProvider from "./auth/AuthProvider";
+import { PublicOnly, RequireAuth } from "./auth/RouteGuards";
 import Sidebar from "./components/layout/Sidebar";
 import Topbar from "./components/layout/Topbar";
+import { useAuth } from "./hooks/useAuth";
 import { useToast } from "./hooks/useToast";
 import { api } from "./lib/api";
-import { clearUser, getSidebarCollapsed, getUser, setSidebarCollapsed, setUser } from "./lib/session";
+import { getSidebarCollapsed, setSidebarCollapsed } from "./lib/session";
 import meta from "./mock/data/meta.json";
 import Admin from "./pages/Admin";
 import Approvals from "./pages/Approvals";
 import Dashboard from "./pages/Dashboard";
 import Emails from "./pages/Emails";
 import Exceptions from "./pages/Exceptions";
+import ForgotPassword from "./pages/ForgotPassword";
 import { Audit, Outbox } from "./pages/Logs";
+import Login from "./pages/Login";
 import Queue from "./pages/Queue";
 import Simulator from "./pages/Simulator";
 import TicketPage from "./pages/Ticket";
 
+/** Public sign-in pages, and every application page behind RequireAuth. */
 export default function App() {
+  return (
+    <AuthProvider>
+      <Routes>
+        <Route path="/login" element={<PublicOnly><Login /></PublicOnly>} />
+        <Route path="/forgot-password" element={<PublicOnly><ForgotPassword /></PublicOnly>} />
+        <Route path="/*" element={<RequireAuth><AppShell /></RequireAuth>} />
+      </Routes>
+    </AuthProvider>
+  );
+}
+
+/** The signed-in application: sidebar, top bar and all AP pages (unchanged apart from auth wiring). */
+function AppShell() {
+  const { session, logout: signOut, switchUser } = useAuth();
+  const me = session.user.username;
   const [users, setUsers] = useState([]);
-  const [me, setMe] = useState(getUser());
   const [counts, setCounts] = useState({});
   const [clock, setClock] = useState(null);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -47,8 +67,9 @@ export default function App() {
 
   const user = users.find((u) => u.username === me);
   const roles = user?.roles ?? [];
-  const change = (u) => { setUser(u); setMe(u); nav("/"); };
-  const logout = () => { setMe(clearUser()); nav("/"); show("You have been logged out"); };
+  const change = (u) => { switchUser(u); nav("/"); };
+  // Clearing the session makes RequireAuth replace this page with /login; Back is bounced there too.
+  const logout = async () => { await signOut(); show("You have been logged out"); };
   const toggleCollapse = () => setCollapsed((c) => !c);
 
   return (

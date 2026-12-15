@@ -6,6 +6,7 @@ import ToastProvider from "./components/ToastProvider";
 import MockDataProvider from "./mock/MockDataProvider";
 import "./styles/styles.css";
 import "./styles/responsive.css";
+import "./styles/auth.css";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>

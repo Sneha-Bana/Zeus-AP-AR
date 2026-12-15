@@ -3,12 +3,13 @@
 // after the DOM globals are installed; see that file for the build command.
 import { act } from "react";
 import { createRoot } from "react-dom/client";
-import { MemoryRouter } from "react-router-dom";
+import { BrowserRouter, MemoryRouter } from "react-router-dom";
 import App from "../src/App";
+import { login, logout } from "../src/auth/authService";
+import { DEMO_PASSWORD } from "../src/auth/mockCredentials";
 import ToastProvider from "../src/components/ToastProvider";
 import MockDataProvider from "../src/mock/MockDataProvider";
 import users from "../src/mock/data/users.json";
-import { setUser } from "../src/lib/session";
 import { clearDb } from "../src/mock/storage";
 import { api } from "../src/lib/api";
 
@@ -19,18 +20,27 @@ const flush = async () => {
   for (let i = 0; i < 5; i++) await act(() => new Promise((r) => setTimeout(r, 0)));
 };
 
+/** Signs in as `username` (pages are behind the sign-in page) and mounts the app at `route`. */
 export async function mount(route, username, extra = [], fresh = false) {
   if (fresh) clearDb();
-  setUser(username);
+  if (username) await login({ identifier: username, password: DEMO_PASSWORD });
+  return render(route, extra);
+}
+
+/** Mounts the app without changing the auth state. `browser: true` uses the real window.history (Back tests). */
+export async function render(route, extra = [], { browser = false } = {}) {
   const el = document.createElement("div");
   document.body.replaceChildren(el);
   const root = createRoot(el);
+  if (browser) window.history.replaceState(null, "", route);
+  const Router = browser ? BrowserRouter : MemoryRouter;
+  const routerProps = browser ? {} : { initialEntries: [route] };
   await act(async () => {
     root.render(
       <MockDataProvider>
-        <MemoryRouter initialEntries={[route]}>
+        <Router {...routerProps}>
           <ToastProvider><App /></ToastProvider>
-        </MemoryRouter>
+        </Router>
       </MockDataProvider>,
     );
   });
@@ -436,4 +446,261 @@ export const FLOWS = [
     if (clk.offset_days) out.push("clock not reset with the demo data");
     return out;
   }, { fresh: false }],
+];
+
+// ---- authentication: [name, check]; each starts signed out with no saved auth state --------------------
+/** Waits (up to `ms`) for `cond()` to be truthy; sign-in calls have a short simulated network delay. */
+export async function waitFor(cond, ms = 3000) {
+  const end = Date.now() + ms;
+  while (Date.now() < end) {
+    if (cond()) return true;
+    await act(() => new Promise((r) => setTimeout(r, 25)));
+  }
+  return Boolean(cond());
+}
+export function resetAuthState() {
+  void logout();
+  for (const k of ["zeus-ap.auth.rememberedId", "zeus-ap.auth.passwords", "zeus-ap.auth.attempts"]) window.localStorage.removeItem(k);
+  window.sessionStorage.removeItem("zeus-ap.auth.reset");
+}
+const h1 = (el) => el.querySelector("h1")?.textContent;
+const onLogin = (el) => h1(el) === "Sign in" && !el.querySelector(".side");
+const inApp = (el) => Boolean(el.querySelector(".side .user-card"));
+const loginForm = (el) => ({
+  id: el.querySelector('input[name="username"]'),
+  pw: el.querySelector('input[name="password"]'),
+  remember: el.querySelector('.check input[type="checkbox"]'),
+  submit: el.querySelector(".auth-submit"),
+});
+async function signInVia(el, id, pw, remember = false) {
+  const f = loginForm(el);
+  await setValue(f.id, id);
+  await setValue(f.pw, pw);
+  if (f.remember.checked !== remember) await click(f.remember);
+  await click(f.submit);
+  await waitFor(() => !el.querySelector(".auth-submit")?.disabled);
+}
+async function logOutVia(el, confirm = true) {
+  if (!el.querySelector(".user-pop")) await click(el.querySelector(".user-card"));
+  await click(el.querySelector(".logout-btn"));
+  if (!el.querySelector(".logout-confirm")) return false;
+  await click(el.querySelector(confirm ? ".logout-confirm .danger" : ".logout-confirm .ghost"));
+  return true;
+}
+
+export const AUTH_FLOWS = [
+  ["protected URL redirects to sign-in", async () => {
+    const out = [];
+    for (const r of ["/", "/queue", "/tickets/1", "/admin", "/audit"]) {
+      const { el, unmount } = await render(r);
+      if (!onLogin(el)) out.push(`${r} rendered without signing in`);
+      await unmount();
+    }
+    return out;
+  }],
+  ["validation messages", async () => {
+    const out = [];
+    const { el, unmount } = await render("/login");
+    await click(loginForm(el).submit);
+    if (!el.textContent.includes("Enter your username or email")) out.push("empty username not reported");
+    await setValue(loginForm(el).id, "psharma@");
+    await click(loginForm(el).submit);
+    if (!el.textContent.includes("Enter a valid email address")) out.push("malformed email not reported");
+    await setValue(loginForm(el).id, "psharma");
+    await click(loginForm(el).submit);
+    if (!el.textContent.includes("Enter your password")) out.push("empty password not reported");
+    if (!onLogin(el)) out.push("signed in with an empty password");
+    await unmount();
+    return out;
+  }],
+  ["invalid credentials are rejected", async () => {
+    const out = [];
+    const { el, unmount } = await render("/login");
+    await signInVia(el, "psharma", "wrong-password");
+    if (!el.querySelector(".err")?.textContent.startsWith("Incorrect username/email or password")) out.push(`wrong password: "${el.querySelector(".err")?.textContent}"`);
+    if (loginForm(el).pw.value !== "") out.push("password not cleared after failure");
+    await signInVia(el, "nobody", DEMO_PASSWORD);
+    if (!el.querySelector(".err")?.textContent.startsWith("Incorrect username/email or password")) out.push("unknown user not rejected with the same message");
+    if (!onLogin(el)) out.push("left the sign-in page");
+    await unmount();
+    return out;
+  }],
+  ["show / hide password", async () => {
+    const { el, unmount } = await render("/login");
+    const out = [];
+    if (loginForm(el).pw.type !== "password") out.push("password visible by default");
+    await click(el.querySelector(".pw-toggle"));
+    if (loginForm(el).pw.type !== "text") out.push("Show did not reveal the password");
+    await click(el.querySelector(".pw-toggle"));
+    if (loginForm(el).pw.type !== "password") out.push("Hide did not mask the password");
+    await unmount();
+    return out;
+  }],
+  ["sign in with username -> dashboard, session in this tab only", async () => {
+    const out = [];
+    const { el, unmount } = await render("/login");
+    await signInVia(el, "psharma", DEMO_PASSWORD);
+    await waitFor(() => h1(el) === "AP operations dashboard");
+    if (h1(el) !== "AP operations dashboard") out.push(`landed on "${h1(el)}"`);
+    if (!el.querySelector(".user-card")?.textContent.includes("Priya Sharma")) out.push("sidebar user not Priya Sharma");
+    if (!window.sessionStorage.getItem("zeus-ap.auth.session")) out.push("session not in sessionStorage");
+    if (window.localStorage.getItem("zeus-ap.auth.session")) out.push("session in localStorage without Remember me");
+    await unmount();
+    return out;
+  }],
+  ["sign in with email (any case), Remember me persists", async () => {
+    const out = [];
+    let { el, unmount } = await render("/login");
+    await signInVia(el, "  SGarcia@ZeusInc.com ", DEMO_PASSWORD, true);
+    await waitFor(() => inApp(el));
+    if (!el.querySelector(".user-card")?.textContent.includes("Sofia Garcia")) out.push("email sign-in failed");
+    if (!window.localStorage.getItem("zeus-ap.auth.session")) out.push("remembered session not in localStorage");
+    await unmount();
+    window.sessionStorage.clear(); // a new browser session: only localStorage survives
+    ({ el, unmount } = await render("/queue"));
+    if (h1(el) !== "Invoices") out.push("remembered session lost after browser restart");
+    if (!(await logOutVia(el))) out.push("no logout confirmation");
+    await waitFor(() => onLogin(el));
+    if (loginForm(el).id?.value !== "SGarcia@ZeusInc.com") out.push(`identifier not pre-filled: "${loginForm(el).id?.value}"`);
+    if (!loginForm(el).remember?.checked) out.push("Remember me not pre-checked");
+    await unmount();
+    return out;
+  }],
+  ["refresh keeps the session and the page", async () => {
+    const out = [];
+    await login({ identifier: "mreyes", password: DEMO_PASSWORD });
+    let { el, unmount } = await render("/approvals");
+    if (h1(el) !== "My approvals") out.push("not on approvals");
+    await unmount();
+    ({ el, unmount } = await render("/approvals")); // same tab, new page load
+    if (h1(el) !== "My approvals") out.push("session lost on refresh");
+    await unmount();
+    return out;
+  }],
+  ["deep link returns to the requested page after sign-in", async () => {
+    const out = [];
+    const { el, unmount } = await render("/approvals");
+    if (!onLogin(el)) return ["not redirected"];
+    await signInVia(el, "mreyes", DEMO_PASSWORD);
+    await waitFor(() => inApp(el));
+    if (h1(el) !== "My approvals") out.push(`landed on "${h1(el)}" instead of approvals`);
+    await unmount();
+    return out;
+  }],
+  ["signed-in user visiting /login goes to the app", async () => {
+    await login({ identifier: "psharma", password: DEMO_PASSWORD });
+    const { el, unmount } = await render("/login");
+    const ok = h1(el) === "AP operations dashboard";
+    await unmount();
+    return ok ? [] : [`got "${h1(el)}"`];
+  }],
+  ["logout asks for confirmation, then clears the session", async () => {
+    const out = [];
+    await login({ identifier: "psharma", password: DEMO_PASSWORD, remember: true });
+    const { el, unmount } = await render("/queue");
+    await logOutVia(el, false);
+    if (!inApp(el)) out.push("Cancel logged out anyway");
+    await logOutVia(el, true);
+    await waitFor(() => onLogin(el));
+    if (!onLogin(el)) out.push("not on the sign-in page after logout");
+    if (!el.textContent.includes("You have been logged out")) out.push("no logout toast");
+    if (window.localStorage.getItem("zeus-ap.auth.session") || window.sessionStorage.getItem("zeus-ap.auth.session")) out.push("session still stored");
+    await unmount();
+    return out;
+  }],
+  ["Back after logout stays on sign-in; next sign-in opens the dashboard", async () => {
+    const out = [];
+    await login({ identifier: "psharma", password: DEMO_PASSWORD });
+    const { el, unmount } = await render("/", [], { browser: true });
+    await click([...el.querySelectorAll(".side nav a")].find((a) => a.textContent.includes("All invoices")));
+    await click([...el.querySelectorAll(".side nav a")].find((a) => a.textContent.includes("Exception hub")));
+    if (window.location.pathname !== "/exceptions") out.push(`nav failed: ${window.location.pathname}`);
+    await logOutVia(el);
+    await waitFor(() => onLogin(el));
+    if (window.location.pathname !== "/login") out.push(`after logout at ${window.location.pathname}`);
+    for (let i = 0; i < 2; i++) {
+      await act(async () => { window.history.back(); await new Promise((r) => setTimeout(r, 50)); });
+      await flush();
+      if (!onLogin(el)) out.push(`Back #${i + 1} showed a protected page (${window.location.pathname})`);
+    }
+    await signInVia(el, "psharma", DEMO_PASSWORD);
+    await waitFor(() => inApp(el));
+    if (h1(el) !== "AP operations dashboard") out.push(`after re-login landed on "${h1(el)}"`);
+    await unmount();
+    return out;
+  }],
+  ["expired session is cleared", async () => {
+    await login({ identifier: "psharma", password: DEMO_PASSWORD });
+    const s = JSON.parse(window.sessionStorage.getItem("zeus-ap.auth.session"));
+    window.sessionStorage.setItem("zeus-ap.auth.session", JSON.stringify({ ...s, expiresAt: Date.now() - 1 }));
+    const { el, unmount } = await render("/");
+    const ok = onLogin(el) && !window.sessionStorage.getItem("zeus-ap.auth.session");
+    await unmount();
+    return ok ? [] : ["expired session still accepted"];
+  }],
+  ["five wrong passwords lock the account", async () => {
+    const out = [];
+    const { el, unmount } = await render("/login");
+    for (let i = 0; i < 5; i++) await signInVia(el, "jsmith", "nope");
+    if (!el.querySelector(".err")?.textContent.includes("locked")) out.push(`no lock message: "${el.querySelector(".err")?.textContent}"`);
+    await signInVia(el, "jsmith", DEMO_PASSWORD);
+    if (inApp(el)) out.push("locked account signed in");
+    await unmount();
+    return out;
+  }],
+  ["forgot password: code, rules, new password works", async () => {
+    const out = [];
+    const { el, unmount } = await render("/login");
+    await setValue(loginForm(el).id, "kwalsh");
+    // HTMLElement.click() is cancelable like a real click, so the router handles the link (click() above is not)
+    await act(async () => { byText(el, "a", "Forgot password?").click(); });
+    await flush();
+    if (h1(el) !== "Reset your password") return ["forgot password page did not open"];
+    const idIn = el.querySelector(".auth-form input");
+    if (idIn.value !== "kwalsh") out.push("identifier not carried over");
+    await setValue(idIn, "ghost");
+    await click(el.querySelector(".auth-submit"));
+    await waitFor(() => !el.querySelector(".auth-submit").disabled);
+    if (!el.textContent.includes("No account matches")) out.push("unknown account not reported");
+    await setValue(el.querySelector(".auth-form input"), "kwalsh@zeusinc.com");
+    await click(el.querySelector(".auth-submit"));
+    await waitFor(() => h1(el) === "Choose a new password");
+    const code = el.querySelector(".demo-code code")?.textContent;
+    if (!/^\d{6}$/.test(code ?? "")) return [...out, "no demo code shown"];
+    if (!/k•+@zeusinc\.com/.test(el.textContent)) out.push("masked email missing");
+    const [codeIn, pw1, pw2] = el.querySelectorAll(".auth-form input");
+    const submit = async () => { await click(el.querySelector(".auth-submit")); await waitFor(() => !el.querySelector(".auth-submit")?.disabled); };
+    await setValue(codeIn, code); await setValue(pw1, "short"); await setValue(pw2, "short"); await submit();
+    if (!el.textContent.includes("At least 8 characters")) out.push("weak password accepted");
+    await setValue(pw1, "NewPass2026"); await setValue(pw2, "NewPass2025"); await submit();
+    if (!el.textContent.includes("Passwords do not match")) out.push("mismatch not reported");
+    await setValue(codeIn, code === "111111" ? "222222" : "111111"); await setValue(pw2, "NewPass2026"); await submit();
+    if (!el.textContent.includes("That code is not correct")) out.push("wrong code accepted");
+    await setValue(codeIn, code); await submit();
+    await waitFor(() => onLogin(el));
+    if (!el.querySelector(".okbox")?.textContent.includes("password has been reset")) out.push("no success notice on sign-in");
+    if (loginForm(el).id?.value !== "kwalsh") out.push("username not pre-filled after reset");
+    await signInVia(el, "kwalsh", DEMO_PASSWORD);
+    if (inApp(el)) out.push("old password still works");
+    await signInVia(el, "kwalsh", "NewPass2026");
+    await waitFor(() => inApp(el));
+    if (!inApp(el)) out.push("new password rejected");
+    await unmount();
+    return out;
+  }],
+  ["switch user (SSO stand-in) still works and moves the session", async () => {
+    const out = [];
+    await login({ identifier: "psharma", password: DEMO_PASSWORD });
+    let { el, unmount } = await render("/");
+    await click(el.querySelector(".user-card"));
+    await waitFor(() => el.querySelectorAll(".user-opt").length > 1);
+    await click([...el.querySelectorAll(".user-opt")].find((b) => b.textContent.includes("Sofia Garcia")));
+    if (!el.querySelector(".user-card")?.textContent.includes("Sofia Garcia")) out.push("switch did not change the user");
+    if (!el.textContent.includes("Audit trail")) out.push("supervisor menu (Audit trail) missing after switch");
+    await unmount();
+    ({ el, unmount } = await render("/mywork"));
+    if (!el.textContent.includes("Tickets assigned to sgarcia")) out.push("switched user lost on refresh");
+    await unmount();
+    return out;
+  }],
 ];
