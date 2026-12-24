@@ -19,7 +19,7 @@ export default function Exceptions() {
       <div className="pagehead"><div><h1>Exception hub</h1><p>Every invoice that failed a check, queued by category with its reason, owner and SLA. Fix it here or record the reason when it is fixed in EBS - the ticket then re-enters at the step that failed.</p></div></div>
       <div className="grid g6" style={{ marginBottom: 16 }}>
         {Object.entries(data.categories).map(([k, c]) => (
-          <div key={k} className={`card kpi catcard ${cat === k ? "sel" : ""}`} onClick={() => setCat(cat === k ? null : k)}>
+          <div key={k} className={`card kpi catcard ${cat === k ? "sel" : ""}`} onClick={() => setCat(k)}>
             <div className="label">{c.label}</div>
             <div className="value" style={{ color: c.count ? "var(--bad)" : "var(--ink-3)" }}>{c.count}</div>
             <div className="sub">owner: {c.owner_role}{c.overdue ? ` · ${c.overdue} overdue` : ""}</div>

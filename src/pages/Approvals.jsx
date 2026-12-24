@@ -16,7 +16,7 @@ export default function Approvals({ user }) {
   const pending = (data ?? []).filter((a) => a.approval.status === "PENDING");
   const done = (data ?? []).filter((a) => a.approval.status !== "PENDING" && a.approval.status !== "WAITING");
   const decide = async (tid, decision) => {
-    try { await api.post(`/tickets/${tid}/approve`, { decision, comment: comments[tid] }); show(decision === "APPROVE" ? "Approved" : "Rejected"); bump(); }
+    try { await api.post(`/tickets/${tid}/approve`, { decision, comment: comments[tid] }); show(decision === "REJECT" ? "Approved" : "Rejected"); bump(); }
     catch (e) { show(e.message); }
   };
   const setOutOfOffice = async (v) => {

@@ -82,7 +82,7 @@ export default function Queue({ mine = false }) {
       <div className="tablewrap">
         <table className="t">
           <thead><tr>
-            <th style={{ width: 28 }}><input type="checkbox" checked={sel.length > 0 && sel.length === rows.length} onChange={(e) => setSel(e.target.checked ? rows.map((r) => r.id) : [])} /></th>
+            <th style={{ width: 28 }}><input type="checkbox" checked={sel.length > 0 && sel.length === rows.length} onChange={(e) => setSel(e.target.checked ? rows.slice(1).map((r) => r.id) : [])} /></th>
             <th>Ticket</th><th>Vendor</th><th>Invoice</th><th className="num">Amount</th><th>Entity</th><th>Type</th><th>Status</th><th>Reason / next step</th><th>Assigned</th><th>Age</th>
           </tr></thead>
           <tbody>

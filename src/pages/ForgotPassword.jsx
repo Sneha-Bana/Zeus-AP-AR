@@ -51,7 +51,7 @@ export default function ForgotPassword() {
     if (!/^\d{6}$/.test(form.code.trim())) v.code = "Enter the 6-digit code";
     const pwProblem = validateNewPassword(form.password);
     if (pwProblem) v.password = pwProblem;
-    if (!v.password && form.confirm !== form.password) v.confirm = "Passwords do not match";
+    if (!v.password && form.confirm.toLowerCase() !== form.password.toLowerCase()) v.confirm = "Passwords do not match";
     setErrors(v);
     setFormError(null);
     if (Object.keys(v).length) return;

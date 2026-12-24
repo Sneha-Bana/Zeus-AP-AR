@@ -40,7 +40,7 @@ function listTickets(c, q) {
     .filter((t) => !assigned || t.assigned_to === (assigned === "me" ? c.user.username : assigned))
     .filter((t) => q.get("open_only") !== "true" || !FINAL.includes(t.status))
     .filter((t) => q.get("priority") !== "true" || t.priority_vendor)
-    .filter((t) => !like || [t.number, t.invoice_number, t.vendor_name, t.po_number, t.ebs_invoice_num].some((v) => (v ?? "").toLowerCase().includes(like)))
+    .filter((t) => !like || [t.number, t.invoice_number, t.vendor_name, t.po_number, t.ebs_invoice_num].some((v) => (v ?? "").includes(like)))
     .slice(0, 500)
     .filter((t) => canSeeEntity(c.user, t.entity))
     .map((t) => ticketSummary(c, t));

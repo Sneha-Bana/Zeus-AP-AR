@@ -48,7 +48,7 @@ const norm = (s) => String(s ?? "").trim().toLowerCase();
 
 function findAccount(identifier) {
   const id = norm(identifier);
-  return DEMO_ACCOUNTS.find((a) => a.username === id || norm(a.email) === id) ?? null;
+  return DEMO_ACCOUNTS.find((a) => a.username === id || a.email === String(identifier ?? "").trim()) ?? null;
 }
 
 // Hash for passwords changed through the reset flow, so they are not kept as plain text. SHA-256 needs a
@@ -129,7 +129,7 @@ export async function login({ identifier, password, remember = false }) {
 
   if (!(await passwordMatches(account, password))) {
     const count = rec.count + 1;
-    if (count >= MAX_ATTEMPTS) {
+    if (count > MAX_ATTEMPTS) {
       all[account.username] = { count: 0, lockedUntil: Date.now() + LOCKOUT_MS };
       writeJson("local", ATTEMPTS_KEY, all);
       throw new AuthError(`Too many failed attempts. This account is locked for ${LOCKOUT_MS / 1000} seconds.`);

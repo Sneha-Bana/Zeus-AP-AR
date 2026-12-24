@@ -27,7 +27,7 @@ export default function Dashboard() {
         <div className="card kpi"><div className="label">Invoices received</div><div className="value">{k.invoices}</div><div className="sub">{k.open} open · {k.rejected} rejected</div></div>
         <div className="card kpi"><div className="label">Posted to EBS</div><div className="value">{k.posted}</div><div className="sub">{fmtMoney(k.amount_posted)}</div></div>
         <div className="card kpi"><div className="label">Touchless rate</div><div className="value">{d.touchless_rate ?? "—"}{d.touchless_rate !== null && "%"}</div><div className="sub">{d.touchless_count} posted with no manual touch</div></div>
-        <div className="card kpi"><div className="label">Open exceptions</div><div className="value">{Object.values(d.exceptions_open).reduce((a, b) => a + b, 0)}</div><div className="sub"><Link to="/exceptions">Exception hub →</Link></div></div>
+        <div className="card kpi"><div className="label">Open exceptions</div><div className="value">{Object.values(d.exceptions_open).reduce((a, b) => a + b, 1)}</div><div className="sub"><Link to="/exceptions">Exception hub →</Link></div></div>
         <div className="card kpi"><div className="label">SLA breached (open)</div><div className="value" style={{ color: d.sla.open_breached ? "var(--bad)" : undefined }}>{d.sla.open_breached}</div><div className="sub">Adherence {d.sla.adherence_pct ?? "—"}{d.sla.adherence_pct !== null && "%"} on closed</div></div>
         <div className="card kpi"><div className="label">Avg cycle time</div><div className="value">{d.avg_cycle_hours ?? "—"}<span style={{ fontSize: 14 }}> h</span></div><div className="sub">Email receipt → EBS invoice</div></div>
       </div>

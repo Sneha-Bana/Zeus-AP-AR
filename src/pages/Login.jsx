@@ -58,7 +58,6 @@ export default function Login() {
       setBusy(false);
       if (err.field) setErrors({ [err.field]: err.message });
       else setFormError(err.message || "Sign-in failed. Please try again.");
-      setForm((f) => ({ ...f, password: "" }));
       pwRef.current?.focus();
     }
   };
